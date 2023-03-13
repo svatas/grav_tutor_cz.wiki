@@ -31,6 +31,7 @@ Podíváte-li se na domovskou stránku projektu na GitHubu zjistíte, že od dob
 
 Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 
+- Je napsán v programovacím jazyce [PHP](https://cs.wikipedia.org/wiki/PHP), 
 - Používá tzv. flatfile strukturu tj. data nejsou ukládána do databáze, ale do souborů v rámci souborového systému
 - Používá moderní technologie jako šablonovací systém [Twig](https://cs.wikipedia.org/wiki/Twig), značkovací jazyk [Markdown](https://cs.wikipedia.org/wiki/Markdown), formát [YAML](https://cs.wikipedia.org/wiki/YAML), komponenty frameworku [Symfony](https://cs.wikipedia.org/wiki/Symfony) a [Doctrine](https://cs.wikipedia.org/wiki/Doctrine_(PHP)).
 - Využívá optimalizovaný systém vyrovnávacích pamětí pro rychlejší zobrazování informací
@@ -43,16 +44,17 @@ Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 - Nabízí plnou kontrolu nad CSS a Javascriptem pro snazší optimalizaci vzhledu
 - Podporuje šablony vzhledu, stačí si jen vybrat nejpohlednější šablonu
 - Rozšiřitelná funkčnost pomocí dodatečných doplňků včetně doplňku Správcovského aj.
+- Z dalších technologií je dobré ještě zmínit [CSS](https://cs.wikipedia.org/wiki/Kask%C3%A1dov%C3%A9_styly), [JavaScript](https://cs.wikipedia.org/wiki/JavaScript), [AJAX](https://cs.wikipedia.org/wiki/AJAX) a [HTML](https://cs.wikipedia.org/wiki/Hypertext_Markup_Language).
 
 ## Příprava běhového prostředí
 
-Pro provozování redakčního systému GRAV potřebujete běhové prostředí, které nabízí webový server a interpet jazyka PHP. Tohle je obvykle dostupné v rámci tzv. hostingových služeb, které pořídíte v řádu stovek korun ročně. Můžete samozřejmě provozovat GRAV i na svém vlastním serveru nebo i na lokálním počítači (WAMP/LAMP/MAMP), ale to je záležitost pokročilých uživatelů. Pokud jím jste, víte určitě co a jak. Žádné další požadavky neexistují.
+Pro provozování redakčního systému GRAV potřebujete běhové prostředí, které nabízí webový server a interpret jazyka PHP. Tohle je obvykle dostupné v rámci tzv. [webhostingových služeb](https://cs.wikipedia.org/wiki/Webhosting), které pořídíte v řádu stovek korun ročně. Můžete samozřejmě provozovat GRAV i na svém vlastním serveru nebo i na lokálním počítači (WAMP/[LAMP](https://cs.wikipedia.org/wiki/LAMP)/MAMP), ale to je záležitost pokročilých uživatelů. Pokud jím jste, víte určitě co a jak. Žádné další požadavky neexistují.
 
-_Poznámka: Hosting je služba, kterou nabízejí firmy pro ty uživatele, kteří chtějí provozovat internetové stránky, ale nechtějí si kvůli tomu pořizovat svůj vlastní server, na kterém by stránky běžely. Služba tak nabízí výpočetní výkon počítače, běhové prostředí a prostor pro uložení dat. Cena se odvíjí od velikosti, místa a typu běhového prostředí, které potřebujete. Z tohoto pohledu je GRAv poměrně nenáročný a jakýkoliv základní tarif hostingu bude pro jeho provoz dostatečný. Na českém trhu působí několik hostingových firem nebo můžete využít i ty zahraniční.._
+_Poznámka: Webhosting je služba, kterou nabízejí firmy pro ty uživatele, kteří chtějí provozovat internetové stránky, ale nechtějí si kvůli tomu pořizovat svůj vlastní server, na kterém by stránky běžely. Služba tak nabízí výpočetní výkon počítače, běhové prostředí a prostor pro uložení dat. Cena se odvíjí od velikosti, místa a typu běhového prostředí, které potřebujete. Z tohoto pohledu je GRAV poměrně nenáročný a jakýkoliv základní tarif hostingu bude pro jeho provoz dostatečný. Na českém trhu působí několik hostingových firem nebo můžete využít i ty zahraniční.._
 
 Základním požadavkem GRAVu verze 1.7.x je webserver (Apache, Nginx, LiteSpeed, Lightly, IIS aj.) a PHP 7.3.6 či vyšší. Vaše poptávka služeb by tedy měla směřovat ke specializované firmě nabízející běhové prostředí splňující tyto minimální požadavky. A výhodou je to, že opravdu nepotřebujete databázi.
 
-Pro používání redakčního systému GRAV je zapotřebí jakýkoliv moderní internetový prohlížeč, který najdete v současných operačních systémech (Mozilla Firefox, Google Chrome, Vivaldi, Microsoft Edge aj.) a na operačním systému či zařízení nezáleží. Lhostejno jestli provozujete Linux, Microsoft Windows, macOS či Google Android a iOS na telefonu. Důležitý je pouze ten prohlížeč. GRAV není samostatnou nainstalovanou aplikací, provozujete jej právě skrz to běhové prostředí na vašem hostingu nebo případně ve vašem počítači, pokud jste pokročilejší, nehledě na to jestli na fyzickém nebo virtuálním počítači.
+Pro používání redakčního systému GRAV je zapotřebí jakýkoliv moderní [internetový prohlížeč](https://cs.wikipedia.org/wiki/Webov%C3%BD_prohl%C3%AD%C5%BEe%C4%8D), který najdete v současných operačních systémech (Mozilla Firefox, Google Chrome, Vivaldi, Microsoft Edge aj.) a na operačním systému či zařízení nezáleží. Lhostejno jestli provozujete Linux, Microsoft Windows, macOS či Google Android a iOS na telefonu. Důležitý je pouze ten prohlížeč. GRAV není samostatnou nainstalovanou aplikací, provozujete jej právě skrz to běhové prostředí na vašem webhostingu nebo případně ve vašem počítači, pokud jste pokročilejší, nehledě na to jestli na fyzickém nebo virtuálním počítači.
 
 ## Instalace
 

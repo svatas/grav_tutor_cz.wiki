@@ -2,7 +2,11 @@
 
 [GRAV](https://cs.wikipedia.org/wiki/Grav) je [svobodný software](https://cs.wikipedia.org/wiki/Svobodn%C3%BD_software), který označujeme výrazem redakční systém. [Redakční systém](https://cs.wikipedia.org/wiki/Syst%C3%A9m_pro_spr%C3%A1vu_obsahu) (někdy také zvaný [Systém pro správu obsahu](https://cs.wikipedia.org/wiki/Syst%C3%A9m_pro_spr%C3%A1vu_obsahu)) je aplikace, která umožní i začátečníkovi vytvářet vlastní [internetové stránky](https://cs.wikipedia.org/wiki/Webov%C3%A1_str%C3%A1nka) bez nutné znalosti programování či technických pojmů spojených s provozem stránek. Uživatel získá poměrně jednoduchou možnost tvorby vlastního obsahu, která není o moc složitější než psaní textu a vkládání obrázků do článků vytvářených v [rozhraní](https://cs.wikipedia.org/wiki/U%C5%BEivatelsk%C3%A9_rozhran%C3%AD), které je hodně podobné rozhraní klasického [textového editoru](https://cs.wikipedia.org/wiki/Textov%C3%BD_editor) (např. [Microsoft Word](https://cs.wikipedia.org/wiki/Microsoft_Word) nebo [LibreOffice Writer](https://cs.wikipedia.org/wiki/LibreOffice_Writer)).
 
+***
+
 _Poznámka: Svobodný software je aplikace, která je vyvíjena jedním nebo skupinou vývojářů, kteří svou práci poskytují tomuto projektu v podobě psaní veřejně dostupného zdrojového kódu. Svoboda spočívá v tom, že každý se může podívat, jak je aplikace vytvořena, v kódu provádět změny a tyto změny dále šířit za podmínek dodržení licence. Byl by však omyl domnívat se, že aplikace musí být poskytována zdarma. V mnoha projektech jsou vývojáři placeni z příspěvků uživatelů. Obvykle je ale práce na svobodném software dobrovolnickou neplacenou aktivitou. Více informací najdete na_ [_Wikipedii_](https://cs.wikipedia.org/wiki/Svobodn%C3%BD_software)_._
+
+***
 
 GRAV, jako redakční systém, je poměrně unikátní v tom, jak je navržen. Pro použití tradičních redakčních systémů je zapotřebí mít k dispozici [běhové prostředí](https://cs.wikipedia.org/wiki/B%C4%9Bhov%C3%A9_prost%C5%99ed%C3%AD) včetně [databázového serveru](https://cs.wikipedia.org/wiki/Datab%C3%A1ze), kam se ukládá vytvořený obsah, tedy články nebo fotografie. To zajišťuje, že změna vzhledu vašich stránek spočívá jen ve změně zobrazovací šablony a obsah, který existuje, bude do nového vzhledu transponován automaticky. Vše je rychlé a snadné. V případě, že chcete vaše stránky např. [zálohovat](https://cs.wikipedia.org/wiki/Z%C3%A1lohov%C3%A1n%C3%AD_dat), musíte uložit veškerý obsah kódu, který stránky vytváří a uložit si i obsah databáze. Pokud chcete vaše stránky obnovit po ztrátě nebo přenést na nový počítač s běhovým prostředím, potřebujete téměř identické prostředí. Pak vše funguje a nesetkáte se s problémy. Ne vždy se vám to ale musí podařit. Příklady tradičních programů je tzv. velká trojka systémů [Joomla](https://www.joomla.org/)!, [Drupal](https://www.drupal.org/) a [Wordpress](https://cs.wordpress.org/). Zvláštnost redakčního systému [GRAV](https://getgrav.org/) spočívá v tom, že pro svůj chod žádný databázový server nepotřebuje. Pokud chcete provést zálohu, stačí si zkopírovat jen příslušnou složku s instancí vašich stránek. Jejich obnovení je pak mnohem jednodušší – soubor přenesete tam, kam potřebujete a obnovíte původní strukturu složek. Veškerý obsah je totiž uložen v souborech ve struktuře složek.
 
@@ -50,7 +54,11 @@ Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 
 Pro provozování redakčního systému GRAV potřebujete běhové prostředí, které nabízí webový server a interpret jazyka PHP. Tohle je obvykle dostupné v rámci tzv. [webhostingových služeb](https://cs.wikipedia.org/wiki/Webhosting), které pořídíte v řádu stovek korun ročně. Můžete samozřejmě provozovat GRAV i na svém vlastním serveru nebo i na lokálním počítači (WAMP/[LAMP](https://cs.wikipedia.org/wiki/LAMP)/MAMP), ale to je záležitost pokročilých uživatelů. Pokud jím jste, víte určitě co a jak. Žádné další požadavky neexistují.
 
+***
+
 _Poznámka: Webhosting je služba, kterou nabízejí firmy pro ty uživatele, kteří chtějí provozovat internetové stránky, ale nechtějí si kvůli tomu pořizovat svůj vlastní server, na kterém by stránky běžely. Služba tak nabízí výpočetní výkon počítače, běhové prostředí a prostor pro uložení dat. Cena se odvíjí od velikosti, místa a typu běhového prostředí, které potřebujete. Z tohoto pohledu je GRAV poměrně nenáročný a jakýkoliv základní tarif hostingu bude pro jeho provoz dostatečný. Na českém trhu působí několik hostingových firem nebo můžete využít i ty zahraniční.._
+
+***
 
 Základním požadavkem GRAVu verze 1.7.x je webserver (Apache, Nginx, LiteSpeed, Lightly, IIS aj.) a PHP 7.3.6 či vyšší. Vaše poptávka služeb by tedy měla směřovat ke specializované firmě nabízející běhové prostředí splňující tyto minimální požadavky. A výhodou je to, že opravdu nepotřebujete databázi.
 
@@ -76,7 +84,10 @@ Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině př
 
 **Obrázek – obrazovka s údaji o uživateli při prvotní inicializaci**
 
+***
+
 _Poznámka: Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají._
+***
 
 Pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
 
@@ -94,6 +105,8 @@ Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně 
 
 Je jasné, že do Správcovské části se nedostanete jen tak, že znáte ten správný odkaz. Potřebujete znát ještě uživatelské jméno hlavního správce (anglicky Super Admin) a také heslo. Teprve až po jejich zadání a kliknutí na tlačítko Přihlásit (anglicky Login) se před vámi objeví rozhraní správcovské části. Uživatelské jméno a heslo definujete právě při tom prvotním kroku inicializace, proto je důležité si jméno a heslo zapamatovat.
 
+***
 _Poznámka: Člověk je tvor omylný a tak se může snadno stát, že jste si nezapamatovali uživatelské jméno a heslo. Pokud trpíte ztrátou paměti menší, můžete snadno zjistit jméno právě založeného uživatele a pak už stačí jen zadat heslo. Pomocí FTP přístupu (nebo pokud provozujete GRAV na lokálním serveru s plným přístupem němu) se přesuňte do složky /users a podívejte se, jaký soubor s příponou yaml se tam vyskytuje. Co je před tečkou, je uživatelské jméno. V našem případě tam bude spravce.yaml. Pokud však neznáte heslo, existuje jen jediná možnost – vymazání tohoto souboru. Po příchodu na stránku se znovu objeví obrazovka s možností zadání parametrů účtu hlavního správce. Dejte si však pozor na to, že kdokoliv, kdo na vaše stránky přijde a zavítal by na stránku správcovské části, by mohl ten účet založit také. Proto by mezi vymazánmí souboru a přechodem k vygenerování účtu znovu měla uplynout co nejkratší doba, abyste „záškodníka" eliminovali._
+***
 
 **Obrázek – Úvodní obrazovka Správcovské části**

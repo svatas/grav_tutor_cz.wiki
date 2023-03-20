@@ -1,0 +1,1 @@
+Tento text je zatím ve stavu rozpracovaném. Je v něm spousta chyb a chybí obrázky.

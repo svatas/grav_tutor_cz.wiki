@@ -9,7 +9,7 @@ Tihle všichni jmenovaní jsou skvělou cílovou skupinou pro využití redakčn
 Je to takový velmi dobrý kompromis mezí široce rozkročeným molochem na straně jedné a stránkou na Facebooku na straně druhé. V prvním případě budete muset zvládnout spoustu věcí proto, abyste něco vytvořili a na straně druhé zase na facebookové stránce nemusíte dojít k plné spokojenosti, co se týká funkcí, které na své stránce chcete mít. V tom vám GRAV skvěle podá pomocnou ruku.
 
 # O Gravu
-Pokud jste se po přečetení předcházejícíh odstavců našli v jedné z těch zmiňovaných skupin, vítejte zde. Pokusíme se pomocí srozumitelných instrukcí a příkladů vysětlit, co obnáší tvorba webových stránek, co k tomu všechno potřebujete a hlavně jak vám v tom může pomoci Grav.
+Pokud jste se po přečtení předcházejících odstavců našli v jedné z těch zmiňovaných skupin, vítejte zde. Pokusíme se pomocí srozumitelných instrukcí a příkladů vysětlit, co obnáší tvorba webových stránek, co k tomu všechno potřebujete a hlavně jak vám v tom může pomoci Grav.
 
 ## Co je Grav?
  
@@ -31,7 +31,7 @@ Na úvod je prostě nutno znát své limity, které GRAV samozřejmě má, ale p
 
 První veřejná verze Gravu se objevila v [červenci 2014](https://github.com/getgrav/grav/releases/tag/0.8.0). Hlavním důvodem bylo to, že programátor [Andy Miller](https://www.youtube.com/watch?v=qZGc69ssE5g) potřeboval redakční systém, který by splňoval podmínky jeho představy nástroje, který je dostatečně flexibilní a jednoduchý a nebyl tak „všeobjímající" jako systémy velké trojky tj. Joomla!, Drupal nebo Wordpress. A protože žádný takový produkt nenašel, rozhodl se vytvořit Grav a nabídnout jej i ostatním. 
 
->Pan Andy Miller stál u zrodu redakčního systému Joomla! A je to na GRAVu vidět, protože přebral některé věci z Joomly a používá je po svém.
+>Pan Andy Miller stál u zrodu redakčního systému Joomla! A je to na Gravu vidět, protože přebral některé věci z Joomly a používá je po svém.
 
 Podíváte-li se na [domovskou stránku projektu na GitHubu](https://github.com/getgrav/grav/releases) zjistíte, že od doby vzniku vyšlo přes 260 verzí (aktuální číslo v březnu 2023) a vývoj samozřejmě aktivně pokračuje. Co se týká podpory češtiny, v dnešní době je čeština integrována a můžete si uživatelské rozhraní přepnout tak, aby na vás mluvilo česky. 
 
@@ -40,7 +40,7 @@ Podíváte-li se na [domovskou stránku projektu na GitHubu](https://github.com/
 Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 
 - Grav je napsán v programovacím jazyce [PHP](https://cs.wikipedia.org/wiki/PHP), 
-- Používá tzv. flatfile strukturu tj. data nejsou ukládána do databáze, ale do souborů v rámci souborového systému
+- Používá tzv. flat-file strukturu tj. data nejsou ukládána do databáze, ale do souborů v rámci souborového systému
 - Používá moderní technologie jako šablonovací systém [Twig](https://cs.wikipedia.org/wiki/Twig), značkovací jazyk [Markdown](https://cs.wikipedia.org/wiki/Markdown), formát [YAML](https://cs.wikipedia.org/wiki/YAML), komponenty frameworku [Symfony](https://cs.wikipedia.org/wiki/Symfony) a [Doctrine](https://cs.wikipedia.org/wiki/Doctrine_(PHP)).
 - Využívá optimalizovaný systém vyrovnávacích pamětí pro rychlejší zobrazování informací
 - Má zabudované zálohování
@@ -59,7 +59,7 @@ Existuje samozřejmě mnoho aplikací redakčního systému. Od těch jednoduš�
 
 Grav se s tím vypořádává trochu jinak. Jeho hlavní zájem je ihned zpřístupnit tvorbu obsahu a provést vás tvorbou struktury stránek. Ty úkony jsou vesměs jednoduché i při řešení komplexnějších problémů, nicméně stále máte plnou kontrolu nad celým procesem a to hned na několika úrovních. Samozřejmě, že i Grav přináší možnost instalace dodatečných rozšíření skrz přívětivé rozhraní a to v řádu sekund. Autoři se také snaží, aby všechny procesy byly pokud možno snadné a pochopitelné a aby vám pochopení a naučení se pracovat s Gravem nezabralo moc času. V zásadě máte dvě možnosti, jak správu stránek provádět - pomocí propracovaného uživatelského rozhraní tzv. Správcovského modulu nebo přímou úpravou souborů (konfigurace nebo vlastní obsah). Každý si může vybrat způsob, který mu vyhovuje.
 
-Z tohoto pohledu je pak možné získat plně funkční internetové stránky s jednoduchou správou obsahu za poměrně krátký čas a při pohledu pod pokličku zjistíte, že i při té zdálivé jednoduchosti je Grav hodně pokročilý a mocný nástroj. 
+Z tohoto pohledu je pak možné získat plně funkční internetové stránky s jednoduchou správou obsahu za poměrně krátký čas a při pohledu pod pokličku zjistíte, že i při té zdánlivé jednoduchosti je Grav hodně pokročilý a mocný nástroj. 
 
 > Hned na úvod se také sluší zmínit, že díky použité technologii se Grav úplně nehodí na výkon požadující stránky nabízející tisíce článků milionům uživatelů na úrovni zpravodajského webu nebo rozsáhlého e-shopu. Na všechny ostatní úkoly se však Grav hodí skvěle.
 
@@ -83,7 +83,7 @@ Pro používání redakčního systému Grav je ještě zapotřebí jakýkoliv m
 
 Jak již bylo zmíněno, Grav je postaven na obyčejných textových souborech, se kterými se pracuje jako s databází a proto už žádnou jinou nepotřebujete. Taky by bylo dobré, pokud byste měli k dispozici vyrovnávací paměť v rámci PHP a to buď APCu, Memcached nebo Redis. Ale asi s tím nelamte hlavu, v rámci vašeho webhostingu je jistě máte k dispozici.
 
->Grav je tak dobře odladěný, že ve výsledku nepotřebujete ani žádný web server a vystačíte si s tím zabudovaným v rámci interpreteru PHP 7.3.6 a novějším. Testování s ním určitě přežijete a uvidíte, jak se s Gravem pracuje. Pokud ale potřebujete pokročilejší vývojové nástroje nebo již rovnou stavíte finální stránky, nedoporučuje se jej využívat. Popis toho (v angličtině), jak nainstalovat Grav s využitím vestavěného web serveru v PHP najdete v [instalační příručce](https://learn.getgrav.org/17/basics/installation#running-grav-with-the-built-in-php-webserver-using-routerphp).
+>Grav je tak dobře odladěný, že ve výsledku nepotřebujete ani žádný web server a vystačíte si s tím zabudovaným v rámci interpretru PHP 7.3.6 a novějším. Testování s ním určitě přežijete a uvidíte, jak se s Gravem pracuje. Pokud ale potřebujete pokročilejší vývojové nástroje nebo již rovnou stavíte finální stránky, nedoporučuje se jej využívat. Popis toho (v angličtině), jak nainstalovat Grav s využitím vestavěného web serveru v PHP najdete v [instalační příručce](https://learn.getgrav.org/17/basics/installation#running-grav-with-the-built-in-php-webserver-using-routerphp).
 
 A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvoření běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
 
@@ -94,7 +94,7 @@ A i když tedy technicky žádný web server nepotřebujete, je určitě lepší
 - [Brew Apache/PHP](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions) je alternativní balíček, který přináší plně konfigurovatelnou instalaci běhového prostředí s různými verzemi PHP.
 
 ## Běhová prostředí pro Microsoft Windows
-- [Laragon](https://laragon.org/) je portable (přenositená verze), izolovaného, rychlého a výkonného univerzálního běhového prostředí pro PHP, Node.js a další. Je to prostředí rychlé, odlehčené a snadno se používající s možností snadného rozšíření.
+- [Laragon](https://laragon.org/) je portable (přenositelná verze), izolovaného, rychlého a výkonného univerzálního běhového prostředí pro PHP, Node.js a další. Je to prostředí rychlé, odlehčené a snadno se používající s možností snadného rozšíření.
 - [XAMPP](https://www.apachefriends.org/index.html) přináší Apache, PHP a MySQL v jednom balíčku.
 - [EasyPHP](https://www.easyphp.org/) nabízí jednoduchý uživatelský balíček pro webhosting a také výkonnější vývojářskou verzi.
 - [MAMP for Windows](https://www.mamp.info/en/windows/) je to jeden z nejoblíbenějších balíčků pro Mac OS, nyní dostupný i ve Windows.
@@ -105,11 +105,11 @@ A i když tedy technicky žádný web server nepotřebujete, je určitě lepší
 Mnoho linuxových distribucí již v základu má Apache server se zabudovaným PHP. Pokud ne, zkuste se podívat do repozitářů své distribuce a balíčky jednoduše nainstalujte.
 
 ## Dodatečné požadavky na webserver Apache
-Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme zmínit, že Grav potřebuje nějaké moduly, které musí v PHP být nainstalovánbay. Jde o tyto moduly:
+Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme zmínit, že Grav potřebuje nějaké moduly, které musí v PHP být nainstalovány. Jde o tyto moduly:
 
 - mod_rewrite
 - mod_ssl (pokud chcete Grav provozovat na SSL alias na adres s https://)
-- mod_mpm_itk_module (pro popdoru uživatelských účtů v Gravu)
+- mod_mpm_itk_module (pro podporu uživatelských účtů v Gravu)
 
 Také byste měli zajistit, že parametr `AllowOverride All` bude nastaven v sekcích `<Directory>` a/nebo `<VirtualHost>` a zpracování souboru `.htaccess` bude korektní a přepisovací pravidla se aktivují.
 
@@ -117,7 +117,7 @@ Také byste měli zajistit, že parametr `AllowOverride All` bude nastaven v sek
 Mohlo by se zdát, že Grav na IIS poběží bez dodatečných úprav, ale není tomu tak. Musíte totiž nainstalovat modul URL Rewrite. 
 
 ## Dodatečné požadavky na PHP
-Většinou se asi nesetkáte s problémy, protože jak váš webhosting, tak i drtivá vetšina zde popisovaných balíčků běhového prostředí má vše už v základu. Čistě z dokumentačních důvodů však zmíníme, které moduly jsou nutné pro použití Gravu. Měli byste aktivovat tyto moduly:
+Většinou se asi nesetkáte s problémy, protože jak váš webhosting, tak i drtivá většina zde popisovaných balíčků běhového prostředí má vše už v základu. Čistě z dokumentačních důvodů však zmíníme, které moduly jsou nutné pro použití Gravu. Měli byste aktivovat tyto moduly:
 
 - curl
 - ctype
@@ -148,7 +148,7 @@ I když bylo několikrát zmíněno, že Grav se používá v rámci prostředí
 
 **Textový editor**
 
-Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostředí Gravu a to lokálně , na vašem počítači. V tiu chvíli oceníte tyto aplikace:
+Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostředí Gravu a to lokálně , na vašem počítači. V tu chvíli oceníte tyto aplikace:
 
 - [Visual Studio Code](https://code.visualstudio.com/) - Pokročilý textový editor zdarma od Microsoftu. Podporuje zvýrazňování syntaxe a mnoho dalších funkcí jako je například náhled na soubory Markdown apod. K použití je zdarma a dostupný je pro Microsoft Windows, Mac OS a Linux. Je to asi nejdoporučovanější aplikace tohoto typu.
 
@@ -156,7 +156,7 @@ Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostř
 
 **FTP klienti**
 
-Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí protokolu FTP. K tomu je zapotřebí mít vhodnou aplikaci. Existuje jich samozřejmě mnoho, některé jen pro určité platformy. Zmínime takové, které fungují na více z nich::
+Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí protokolu FTP. K tomu je zapotřebí mít vhodnou aplikaci. Existuje jich samozřejmě mnoho, některé jen pro určité platformy. Zmíníme takové, které fungují na více z nich::
 
 - [FileZilla](https://filezilla-project.org/) - pro MacOS, Microsoft Windows a Linux. Asi nejznámější aplikace pro používání FTP protokolu. Je zdarma.
 
@@ -181,9 +181,9 @@ Prvním krokem automatické instalace na webhostingu je ověření, že vaše b�
 
 **Obrázek – parametry instalace**
 
-Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte zakoupenou službu hostingu, kontaktujte jejich podporu a domluvte s nimi nápravu. Jakékoliv chyby, které vám instalátor oznámí totiž opravdu souvisí s běhovým prostředím, které nemáte z pozice klienta možnost ovlivnit. Neexistuje žádná možnost, že byste požadavky ignorovali, Grav vám v tomto případě nepoběží. Pokud to bude překážkou na straně hostingu, který s vámi nebude chtít danou věc vyřešit (tžřeba instalaci nějaké chybějící knihovny nebo modulu) musíte asi přejít jinam.
+Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte zakoupenou službu hostingu, kontaktujte jejich podporu a domluvte s nimi nápravu. Jakékoliv chyby, které vám instalátor oznámí totiž opravdu souvisí s běhovým prostředím, které nemáte z pozice klienta možnost ovlivnit. Neexistuje žádná možnost, že byste požadavky ignorovali, Grav vám v tomto případě nepoběží. Pokud to bude překážkou na straně hostingu, který s vámi nebude chtít danou věc vyřešit (třeba instalaci nějaké chybějící knihovny nebo modulu) musíte asi přejít jinam.
 
-Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a Grav vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Spravcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše. Proto volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
+Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a Grav vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Správcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše. Proto volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
 
 **Obrázek – obrazovka s údaji o uživateli při prvotní inicializaci**
 
@@ -203,19 +203,19 @@ Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně 
 
 Je jasné, že do Správcovské části se nedostanete jen tak, že znáte ten správný odkaz. Potřebujete znát ještě uživatelské jméno hlavního správce (anglicky Super Admin) a také heslo. Teprve až po jejich zadání a kliknutí na tlačítko Přihlásit (anglicky Login) se před vámi objeví rozhraní správcovské části. Uživatelské jméno a heslo definujete právě při tom prvotním kroku inicializace, proto je důležité si jméno a heslo zapamatovat.
 
->Člověk je tvor omylný a tak se může snadno stát, že jste si nezapamatovali uživatelské jméno a heslo. Pokud trpíte ztrátou paměti menší, můžete snadno zjistit jméno právě založeného uživatele a pak už stačí jen zadat heslo. Pomocí FTP přístupu (nebo pokud provozujete GRAV na lokálním serveru s plným přístupem němu) se přesuňte do složky /users a podívejte se, jaký soubor s příponou yaml se tam vyskytuje. Co je před tečkou, je uživatelské jméno. V našem případě tam bude spravce.yaml. Pokud však neznáte heslo, existuje jen jediná možnost – vymazání tohoto souboru. Po příchodu na stránku se znovu objeví obrazovka s možností zadání parametrů účtu hlavního správce. Dejte si však pozor na to, že kdokoliv, kdo na vaše stránky přijde a zavítal by na stránku správcovské části, by mohl ten účet založit také. Proto by mezi vymazánmí souboru a přechodem k vygenerování účtu znovu měla uplynout co nejkratší doba, abyste „záškodníka" eliminovali.
+>Člověk je tvor omylný a tak se může snadno stát, že jste si nezapamatovali uživatelské jméno a heslo. Pokud trpíte ztrátou paměti menší, můžete snadno zjistit jméno právě založeného uživatele a pak už stačí jen zadat heslo. Pomocí FTP přístupu (nebo pokud provozujete GRAV na lokálním serveru s plným přístupem němu) se přesuňte do složky /users a podívejte se, jaký soubor s příponou yaml se tam vyskytuje. Co je před tečkou, je uživatelské jméno. V našem případě tam bude spravce.yaml. Pokud však neznáte heslo, existuje jen jediná možnost – vymazání tohoto souboru. Po příchodu na stránku se znovu objeví obrazovka s možností zadání parametrů účtu hlavního správce. Dejte si však pozor na to, že kdokoliv, kdo na vaše stránky přijde a zavítal by na stránku správcovské části, by mohl ten účet založit také. Proto by mezi vymazání souboru a přechodem k vygenerování účtu znovu měla uplynout co nejkratší doba, abyste „záškodníka" eliminovali.
 
 **Obrázek – Úvodní obrazovka Správcovské části**
 
 ## Obhlídka správcovského rozhraní
 
-Správcovský modul (také někdy Admin modul) je rozšíření redakčního systému GRAV, které do líbivého grafického rozhraní přináší funkce pro správu stránek bez nutnosti přímé editace souborů uložený v souborovém systému. Je vytvořen tak, aby i naprostý začátečník mohl velmi jednoduše přidávat obsah. Jde tedy o zpostředkování nástroje pro správu obsahu tak, aby se uživatel soustředil na obsah a ne na způsoby, jak jej na stránky dostat.
+Správcovský modul (také někdy Admin modul) je rozšíření redakčního systému GRAV, které do líbivého grafického rozhraní přináší funkce pro správu stránek bez nutnosti přímé editace souborů uložený v souborovém systému. Je vytvořen tak, aby i naprostý začátečník mohl velmi jednoduše přidávat obsah. Jde tedy o zprostředkování nástroje pro správu obsahu tak, aby se uživatel soustředil na obsah a ne na způsoby, jak jej na stránky dostat.
 
 >Pokud jste pokročilý uživatel a nechcete se správcovským modulem zabývat, stále máte možnost upravovat stránky a konfiguraci ručně a přímo v příslušných souborech.
 
 ## Jaké základní funkce modul nabízí?
-- Přihlašování pomocí existujícíh uživatelských účtů a zároveň správu těchto účtů
-- Aktualizace jádra GRAVu a nainstalovaných doplňků
+- Přihlašování pomocí existujících uživatelských účtů a zároveň správu těchto účtů
+- Aktualizace jádra Gravu a nainstalovaných doplňků
 - Zálohování
 - Normální a Expertní mód úprav obsahu (editace skrz editor nebo práce s YAML soubory)
 - Přidávání/Úpravy a správa stránek/článků s obsahem

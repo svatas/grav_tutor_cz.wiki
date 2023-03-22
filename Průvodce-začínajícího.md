@@ -146,6 +146,6 @@ Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostř
 
 Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí protokolu FTP. K tomu je zapotřebí mít vhodnou aplikaci. Existuje jich samozřejmě mnoho, některé jen pro určité platformy. Zmínime takové, které fungují na více z nich::
 
--[FileZilla](https://filezilla-project.org/) - MacOS/Windows/Linux - Asi nejznámější aplikace pro používání FTP protokolu. Je zdarma.
+- [FileZilla](https://filezilla-project.org/) - MacOS/Windows/Linux - Asi nejznámější aplikace pro používání FTP protokolu. Je zdarma.
 
--[Double Commander](https://github.com/doublecmd/doublecmd/releases) - MacOS/Windows/Linux - Je to dvoupanelový správce souborů s možností používání FTP protokolu. Je multiplatformní a zdarma.
+- [Double Commander](https://github.com/doublecmd/doublecmd/releases) - MacOS/Windows/Linux - Je to dvoupanelový správce souborů s možností používání FTP protokolu. Je multiplatformní a zdarma.

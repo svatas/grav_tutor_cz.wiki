@@ -73,14 +73,15 @@ Jak již bylo zmíněno, Grav je postaven na obyčejných textových souborech, 
 
 >Grav je tak dobře odladěný, že ve výsledku nepotřebujete ani žádný web server a vystačíte si s tím zabudovaným v rámci interpreteru PHP 7.3.6 a novějším. Testování s ním určitě přežijete a uvidíte, jak se s Gravem pracuje. Pokud ale potřebujete pokročilejší vývojové nástroje nebo již rovnou stavíte finální stránky, nedoporučuje se jej využívat. Popis toho (v angličtině), jak nainstalovat Grav s využitím vestavěného web serveru v PHO najdete v [instalační příručce](https://learn.getgrav.org/17/basics/installation#running-grav-with-the-built-in-php-webserver-using-routerphp).
 
-A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvořní běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
+A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvoření běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
 
-Mac
-MacOS 10.14 Mojave already ships with the Apache Web server and PHP 7.1, so job done!
-[MAMP/MAMP Pro](https://www.mamp.info/en/mac/) comes with Apache, MySQL and of course PHP. It is a great way to get more control over which version of PHP you are running, setting up virtual hosts, plus other useful features such as automatically handling dynamic DNS.
-[AMPPS](https://www.ampps.com/downloads) is a software stack from Softaculous enabling Apache, PHP, Perl, Python,.. This includes everything you need (and more) for GRAV development.
-[Brew Apache/PHP](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions) is an alternative approach that allows a fully configurable installation with various PHP versions.
-Windows
+*Mac*
+- MacOS již v základní instalaci obsahuje Apache Web server a PHP, takže máte hotovo!
+- [MAMP/MAMP Pro](https://www.mamp.info/en/mac/) přináší Apache, MySQL a také PHP. Je to dobrá volba, protože můžete mít kontrolu nad verzemi PHP, které běží, v nastavování virtuálních hostitelů a dalších věcí jako je např. používání DNS apod.
+- [AMPPS](https://www.ampps.com/downloads) je software od Softaculous nabízející Apache, PHP, Perl, Python atd. Obsahuje tak všechno (a samozřejmě i více) co budete potřebovat pro tvorbu stránek v Gravu.
+- [Brew Apache/PHP](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions) je alternativní balíček, který přináší plně konfigurovatelnou instalaci běhového prostředí s různými verzemi PHP.
+
+*Windows*
 [Laragon](https://laragon.org/) portable, isolated, fast & powerful universal development environment for PHP, Node.js, and more. It is fast, lightweight, easy-to-use and easy-to-extend.
 [XAMPP](https://www.apachefriends.org/index.html) provides Apache, PHP, and MySQL in one simple package.
 [EasyPHP](https://www.easyphp.org/) provides a personal Web hosting package as well as a more powerful developer version.

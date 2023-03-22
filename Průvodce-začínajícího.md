@@ -101,62 +101,34 @@ Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme z
 
 Také byste měli zajistit, že parametr `AllowOverride All` bude nastaven v sekcích `<Directory>` a/nebo `<VirtualHost>` a zpracování souboru `.htaccess` bude korektní a přepisovací pravidla se aktivují.
 
-IIS Requirements
-Although IIS is considered a web server ready to run 'out-of-the-box', some changes need to be made.
+## Požadavky na webserver IIS
+Mohlo by se zdát, že Grav na IIS poběží bez dodatečných úprav, ale není tomu tak. Musíte totiž nainstalovat modul URL Rewrite. 
 
-To get Grav running on an IIS server, you need to install URL Rewrite. This can be accomplished using Microsoft Web Platform Installer from within IIS. You can also install URL Rewrite by going to [iis.net](https://www.iis.net/downloads/microsoft/url-rewrite).
+## Dodatečné požadavky na PHP
+Většinou se asi nesetkáte s problémy, protože jak váš webhosting, tak i drtivá vetšina zde popisovaných balíčků běhového prostředí má vše už v základu. Čistě z dokumentačních důvodů však zmíníme, které moduly jsou nutné pro použití Gravu. Měli byste aktivovat tyto moduly:
 
-PHP Requirements
-Most hosting providers and even local LAMP setups have PHP pre-configured with everything you need for Grav to run 'out-of-the-box'. However, some Windows setups, and even Linux distributions local or on VPS (I'm looking at you Debian!) - ship with a very minimal PHP compile. Therefore, you may need to install or enable these PHP modules:
+- curl
+- ctype
+- dom
+- gd
+- json
+- mbstring
+- openssl
+- session
+- simplexml
+- xml
+- zip
 
-curl (client for URL handling used by GPM)
-ctype (used by symfony/yaml/Inline)
-dom (used by grav/admin newsfeed)
-gd (a graphics library used to manipulate images)
-json (used by Symfony/Composer/GPM)
-mbstring (multibyte string support)
-openssl (secure sockets library used by GPM)
-session (used by toolbox)
-simplexml (used by grav/admin newsfeed)
-xml (XML support)
-zip extension support (used by GPM)
-For enabling openssl and (un)zip support you will need to find in the php.ini file of your Linux distribution for lines like:
+Pokud chcete ještě "vymakanější" prostředí, doinstalujte také:
+- apcu (lepší cache)
+- opcache (rychlejší PHP)
+- yaml PECL (rychlejší zpracování YAML souborů)
+- xdebug
 
-;extension=openssl.so
-;extension=zip.so
-and remove the leading semicolon.
+## Práva na soubory
+Aby fungoval Grav jak má, musí mít váš webserver přístup k souborů pro zápis do logů, cache aj.
 
-Optional Modules
-apcu for increased cache performance
-opcache for increased PHP performance
-yaml PECL Yaml provides native yaml processing and can dramatically increase performance
-xdebug useful for debugging in a development environment
-Permissions
-For Grav to function correctly, your web server needs to have the appropriate file permissions to write logs, caches, etc. When using either the [CLI](https://learn.getgrav.org/17/advanced/grav-cli) (Command Line Interface) or [GPM](https://learn.getgrav.org/17/advanced/grav-gpm) (Grav Package Manager), the user running PHP from the command line also needs to have the appropriate permissions to modify files.
-
-By default, Grav will install with 644 and 755 permissions for files and folders, respectively. Most hosting providers have configurations that ensure that a web server running PHP will allow you to create and modify files within your user account. This means that Grav runs out-of-the-box on the vast majority of hosting providers.
-
-However, if you are running on a dedicated server or even your local environment, you may need to adjust permissions to ensure your user and your web server can modify files as needed. There are a couple of approaches you can take.
-
-In a local development environment, you can usually configure your web server to run under your user profile. This way the web server will always allow you to create and modify files.
-
-Change the group permissions on all files and folders so that the web server's group has write access to files and folders while keeping the standard permissions. This requires a few commands to make this work.
-
-First, find out which user Apache runs with by running the following command:
-
-ps aux | grep -v root | grep apache | cut -d\  -f1 | sort | uniq
-Now, find out which group this user belongs to by running this command (note: adjust USERNAME with the apache username you found in the previous command)
-
-groups USERNAME
-(note: adjust GROUP to be the group your apache runs under, found in the previous command. [www-data, apache, nobody, etc.]):
-
-chgrp -R GROUP .
-find . -type f | xargs chmod 664
-find ./bin -type f | xargs chmod 775
-find . -type d | xargs chmod 775
-find . -type d | xargs chmod +s
-umask 0002
-If you need to invoke superuser permissions, you would run find … | sudo xargs chmod … instead.
+Jako výchozí práva na soubory a složky potřebuje Grav práva `644` and `755`. Tohle by ale na většině webhostingů neměl být žádný problém. Zmiňujeme to hlavně proto, pokud provozujete server ve své správě. Pokud narazíte na problémy, víte, kde začít.
 
 Recommended Tools
 PhpStorm

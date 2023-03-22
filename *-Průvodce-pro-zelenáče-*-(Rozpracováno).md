@@ -110,6 +110,20 @@ _Poznámka: Člověk je tvor omylný a tak se může snadno stát, že jste si n
 ***
 
 **Obrázek – Úvodní obrazovka Správcovské části**
+
 ### Obhlídka správcovského rozhraní
 
 Správcovský moudl (také někdy Admin modul) je rozšíření redakčního systému GRAV, které do líbivého grafického rozhraní přináší funkce pro správu stránek bez nutnosti přímé editace souborů uložený v souborovém systému. Je vytvořen tak, aby i naprostý začátečník mohl velmi jednoduše přidávat obsah. Jde tedy o zpostředkování nástroje pro správu obsahu tak, aby se uživatel soustředil na obsah a ne na způsoby, jak jej na stránky dostat.
+
+_Poznámka: Pokud jste pokročilý uživatel a nechcete se správcovským modulem zabývat, stále máte možnost upravovat stránky a konfiguraci ručně a přímo v příslušných souborech._
+
+### Jaké základní funkce modul nabízí?
+- Přihlašování pomocí existujícíh uživatelských účtů a zároveň správu těchto účtů
+- Aktualizace jádra GRAVu a nainstalovaných doplňků
+- Zálohování
+- Normální a Expertní mód úprav obsahu (editace skrz editor nebo práce s YAML soubory)
+- Přidávání/Úpravy a správa stránek/článků s obsahem
+- Správu médií (obrázků a videí např.)
+- Práci s grafickými vzhledy stránek (tzv. Témata)
+- Základní správu uživatelských přístupů (tzv. ACL)
+- Instalaci a správu doplňků

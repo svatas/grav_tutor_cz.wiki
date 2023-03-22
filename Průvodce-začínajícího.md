@@ -9,6 +9,8 @@ Tihle všichni jmenovaní jsou skvělou cílovou skupinou pro využití redakčn
 Je to takový velmi dobrý kompromis mezí široce rozkročeným molochem na straně jedné a stránkou na Facebooku na straně druhé. V prvním případě budete muset zvládnout spoustu věcí proto, abyste něco vytvořili a na straně druhé zase na facebookové stránce nemusíte dojít k plné spokojenosti, co se týká funkcí, které na své stránce chcete mít. V tom vám GRAV skvěle podá pomocnou ruku.
 
 # O Gravu
+Pokud jste se po přečetení předcházejícíh odstavců našli v jedné z těch zmiňovaných skupin, vítejte zde. Pokusíme se pomocí srozumitelných instrukcí a příkladů vysětlit, co obnáší tvorba webových stránek, co k tomu všechno potřebujete a hlavně jak vám v tom může pomoci Grav.
+
 ## Co je Grav?
  
 Grav je rychlá, jednoduchá a velmi flexibilní aplikace, určená k tvorbě webových stránek. Můžeme ji charakterizovat jak tzv. redakční systém. I když jsou postupy a principy v ní používané společné i jiným redakčním systémům (jako např. [Joomla](https://www.joomla.org/), [WordPress](https://wordpress.org/), a [Drupal](https://www.drupal.org/)), velmi zásadně se liší svou filozofií. Jejím základem je využívání tzv. flat-file souborů (jsou to datové soubory, které jsou používány místo databázového serveru)  a tzv. "nulová instalace," což si lze představit jako to, že příslušný ZIP balíček s Gravem jednoduše rozbalíte do souborového systému a od té chvíle můžete Grav používat. Aplikace je velmi nenáročná na výkon běhového prostředí, protože hlavní "žrout" výkonu - databázový server, je zde nahrazen prostými soubory.

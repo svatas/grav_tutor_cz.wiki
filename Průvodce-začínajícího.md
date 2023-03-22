@@ -130,39 +130,19 @@ Aby fungoval Grav jak má, musí mít váš webserver přístup k souborů pro z
 
 Jako výchozí práva na soubory a složky potřebuje Grav práva `644` and `755`. Tohle by ale na většině webhostingů neměl být žádný problém. Zmiňujeme to hlavně proto, pokud provozujete server ve své správě. Pokud narazíte na problémy, víte, kde začít.
 
-# Recommended Tools
-PhpStorm
-Grav is developed using [PhpStorm](https://www.jetbrains.com/phpstorm/), which makes it the best IDE for Grav. However, it does not come for free.
+## Doporučené nástroje
 
-PhpStorm is best suited for PHP developers, including people who write complicated Grav plugins. It offers automated code compilation for Grav (you just need to add Grav and any plugin you use into includes), and many other tools to aid with the code development. It has also good support for formatting twig, yaml, html, js, scss and tailwind.
+I když bylo několikrát zmíněno, že Grav se používá v rámci prostředí internetového prohlížeče, chtěli bychom vám doporučit několik nástrojů před tím, než začnete pomocí uživatelského rozhraní vaše stránky spravovat. 
 
-Text Editors
-Although you can get away with Notepad, Textedit, Vi, or whatever default text editor comes with your platform, we recommend using a good text editor with syntax highlighting to make things easier. Here are some recommended options:
+*Textový editor*
+Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostředí Gravu a to lokálně , na vašem počítači. V tiu chvíli oceníte tyto aplikace:
 
-[Visual Studio Code](https://code.visualstudio.com/) - Similar to [Atom](https://atom.io/), it's built using Electron, Node, as well as HTML/CSS. It's quite lightweight and has many plugins available, including very good support for PHP and JavaScript. This is the current recommended editor for developing for Grav.
-Atom - MacOS/Windows/Linux - A new editor developed by Github. It's free and open source. It is similar to Sublime, but does not have the sheer depth of plugins available yet.
-[SublimeText](https://www.sublimetext.com/) - MacOS/Windows/Linux - A commercial developer's editor, but well worth the price. Very powerful especially combined with plugins such as [Markdown Extended](https://sublime.wbond.net/packages/Markdown%20Extended), [Pretty YAML](https://sublime.wbond.net/packages/Pretty%20YAML), and [PHP-Twig](https://sublime.wbond.net/packages/PHP-Twig).
-[Notepad++](https://notepad-plus-plus.org/) - Windows - A free and very popular developer's editor for Windows.
-[Bluefish](https://bluefish.openoffice.nl/index.html) - MacOS/Windows/Linux - A free, open source text editor geared towards programmers and web developers.
-[Kate](https://kate-editor.org/about-kate/) - MacOS/Windows/Linux - A light yet powerfull and versatile opensource text editor and programming tool, supporting highlighting for over 300 languages (including Markdown).
-Markdown Editors
-Another option if you primarily work with just creating content, is to use a dedicated Markdown Editor. These often are very content-centric and usually provide a live-preview of your content rendered as HTML. There are literally hundreds of these, but some good options include:
+- [Visual Studio Code](https://code.visualstudio.com/) - Pokročilý textový editor zdarma od Microsoftu. Podporuje zvýrazňování syntaxe a mnoho dalších funkcí jako je například náhled na soubory Markdown apod. K použití je zdarma a dostupný je pro Microsoft Windows, Mac OS a Linux. Je to asi nejdoporučovanější aplikace tohoto typu.
 
-[MacDown](https://macdown.uranusjr.com/) - MacOS - Free, a simple, lightweight open source Markdown editor.
-[LightPaper](https://getlightpaper.com/) - MacOS - $17.99, clean, powerful. Our markdown editor of choice on the Mac. Get 25% OFF with Discount Code: GET_GRAV_25
-[MarkDrop](https://culturezoo.com/markdrop/) - MacOS - $5, but super clean and Droplr support built-in.
-[MarkdownPad](https://markdownpad.com/) - Windows - Free and Pro versions. Even has YAML front-matter support. An excellent solution for Windows users.
-[Mark Text](https://github.com/marktext/marktext) - Free, open source Markdown editor for Windows / Linux / MacOS.
-FTP Clients
-Although there are many ways to deploy Grav, fundamentally you only need to copy your local site to your hosting provider. The most basic way to do this is with an [FTP Client](https://en.wikipedia.org/wiki/File_Transfer_Protocol). There are many available, but some recommended ones include:
+- [Pulsar](https://pulsar-edit.dev/download.html) - další pokročilý editor pro Microsoft Windows, Mac OS a Linux. Je to nástupce dnes již ukončeného projektu Atom, původně vyvíjeného na GitHubu. Je k dispozici zdarma a s širokým spektrem funkcí doplňků, podobně jako VS Code.
 
-[Transmit](https://panic.com/transmit/) - MacOS - The de facto FTP/SFTP client on MacOS. Easy to use, fast, folder-syncing and pretty much anything else you could ask for.
-[FileZilla](https://filezilla-project.org/) - MacOS/Windows/Linux - Probably the best option for Windows and Linux users. Free and very powerful (but very ugly on the Mac!).
-[Cyberduck](https://cyberduck.io/) - MacOS/Windows - A decent free option for both MacOS and Windows users. Not as full-featured as the others.
-[ForkLift](https://www.binarynights.com/forklift/) - MacOS - A solid alternative to Transmit, and slightly cheaper to boot.
-Git
-If you run the [Git](https://git-scm.com/) distributed version control system on your development and server environments, you can set up a simple workflow via a hosted Git service like [Github](https://github.com/) or [GitLab](https://about.gitlab.com/). This is slightly more work to set up, but provides a cleaner, more robust workflow that takes care of backups for you. Try this only if you are comfortable with Git and its client tools.
+*FTP klienti*
+Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí protokolu FTP. K tomu je zapotřebí mít vhodnou aplikaci. Existuje jich samozřejmě mnoho, některé jen pro určité platformy. Zmínime takové, které fungují na více z nich::
 
-We provide more details about using Git in your workflow later under [Deploying with Git](https://learn.getgrav.org/17/webservers-hosting/deploying-with-git) section in the [Web Servers & Hosting chapter](https://learn.getgrav.org/17/webservers-hosting).
-
-Found errors? Think you can improve this documentation? Simply click the  Edit link at the top of the page, and then the  icon on Github to make your changes.
+-[FileZilla](https://filezilla-project.org/) - MacOS/Windows/Linux - Asi nejznámější aplikace pro používání FTP protokolu. Je zdarma.
+-[Double Commander](https://github.com/doublecmd/doublecmd/releases) - MacOS/Windows/Linux - Je to dvoupanelový správce souborů s možností používání FTP protokolu. Je multiplatformní a zdarma.

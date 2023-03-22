@@ -130,7 +130,7 @@ Aby fungoval Grav jak má, musí mít váš webserver přístup k souborů pro z
 
 Jako výchozí práva na soubory a složky potřebuje Grav práva `644` and `755`. Tohle by ale na většině webhostingů neměl být žádný problém. Zmiňujeme to hlavně proto, pokud provozujete server ve své správě. Pokud narazíte na problémy, víte, kde začít.
 
-Recommended Tools
+# Recommended Tools
 PhpStorm
 Grav is developed using [PhpStorm](https://www.jetbrains.com/phpstorm/), which makes it the best IDE for Grav. However, it does not come for free.
 

@@ -79,9 +79,10 @@ Vezměte si pero, papír a poznamenejte si nutné požadavky, pokud se budete n�
 
 Tádydádydá! To je skutečně všechno!
 
+Pro používání redakčního systému Grav je ještě zapotřebí jakýkoliv moderní [internetový prohlížeč](https://cs.wikipedia.org/wiki/Webov%C3%BD_prohl%C3%AD%C5%BEe%C4%8D), který najdete v současných operačních systémech (Mozilla Firefox, Google Chrome, Vivaldi, Microsoft Edge aj.) a na operačním systému či zařízení nezáleží. Lhostejno jestli provozujete Linux, Microsoft Windows, macOS či Google Android a iOS na telefonu. Důležitý je pouze ten prohlížeč. Grav není samostatnou nainstalovanou aplikací, provozujete jej právě skrz to běhové prostředí na vašem webhostingu nebo případně ve vašem počítači, pokud jste pokročilejší, nehledě na to jestli na fyzickém nebo virtuálním počítači.
 Jak již bylo zmíněno, Grav je postaven na obyčejných textových souborech, se kterými se pracuje jako s databází a proto už žádnou jinou nepotřebujete. Taky by bylo dobré, pokud byste měli k dispozici vyrovnávací paměť v rámci PHP a to buď APCu, Memcached nebo Redis. Ale asi s tím nelamte hlavu, v rámci vašeho webhostingu je jistě máte k dispozici.
 
->Grav je tak dobře odladěný, že ve výsledku nepotřebujete ani žádný web server a vystačíte si s tím zabudovaným v rámci interpreteru PHP 7.3.6 a novějším. Testování s ním určitě přežijete a uvidíte, jak se s Gravem pracuje. Pokud ale potřebujete pokročilejší vývojové nástroje nebo již rovnou stavíte finální stránky, nedoporučuje se jej využívat. Popis toho (v angličtině), jak nainstalovat Grav s využitím vestavěného web serveru v PHO najdete v [instalační příručce](https://learn.getgrav.org/17/basics/installation#running-grav-with-the-built-in-php-webserver-using-routerphp).
+>Grav je tak dobře odladěný, že ve výsledku nepotřebujete ani žádný web server a vystačíte si s tím zabudovaným v rámci interpreteru PHP 7.3.6 a novějším. Testování s ním určitě přežijete a uvidíte, jak se s Gravem pracuje. Pokud ale potřebujete pokročilejší vývojové nástroje nebo již rovnou stavíte finální stránky, nedoporučuje se jej využívat. Popis toho (v angličtině), jak nainstalovat Grav s využitím vestavěného web serveru v PHP najdete v [instalační příručce](https://learn.getgrav.org/17/basics/installation#running-grav-with-the-built-in-php-webserver-using-routerphp).
 
 A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvoření běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
 
@@ -159,3 +160,4 @@ Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí
 - [FileZilla](https://filezilla-project.org/) - pro MacOS, Microsoft Windows a Linux. Asi nejznámější aplikace pro používání FTP protokolu. Je zdarma.
 
 - [Double Commander](https://github.com/doublecmd/doublecmd/releases) - K dispozici pro MacOS Microsoft Windows i pro Linux. Je to dvoupanelový správce souborů s možností používání FTP protokolu. Je multiplatformní a zdarma.
+

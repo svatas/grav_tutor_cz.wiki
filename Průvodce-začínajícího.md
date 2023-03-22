@@ -75,28 +75,30 @@ Jak již bylo zmíněno, Grav je postaven na obyčejných textových souborech, 
 
 A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvoření běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
 
-*Mac*
+## Běhové prostředí pro Mac
 - MacOS již v základní instalaci obsahuje Apache Web server a PHP, takže máte hotovo!
 - [MAMP/MAMP Pro](https://www.mamp.info/en/mac/) přináší Apache, MySQL a také PHP. Je to dobrá volba, protože můžete mít kontrolu nad verzemi PHP, které běží, v nastavování virtuálních hostitelů a dalších věcí jako je např. používání DNS apod.
 - [AMPPS](https://www.ampps.com/downloads) je software od Softaculous nabízející Apache, PHP, Perl, Python atd. Obsahuje tak všechno (a samozřejmě i více) co budete potřebovat pro tvorbu stránek v Gravu.
 - [Brew Apache/PHP](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions) je alternativní balíček, který přináší plně konfigurovatelnou instalaci běhového prostředí s různými verzemi PHP.
 
 *Windows*
-[Laragon](https://laragon.org/) portable, isolated, fast & powerful universal development environment for PHP, Node.js, and more. It is fast, lightweight, easy-to-use and easy-to-extend.
-[XAMPP](https://www.apachefriends.org/index.html) provides Apache, PHP, and MySQL in one simple package.
-[EasyPHP](https://www.easyphp.org/) provides a personal Web hosting package as well as a more powerful developer version.
-[MAMP for Windows](https://www.mamp.info/en/windows/) is a long-time Mac favorite, but now available for Windows.
-[IIS with PHP](https://php.iis.net/) is a fast way to run PHP on Windows.
-[AMPPS](https://www.ampps.com/downloads) is a software stack from Softaculous enabling Apache, PHP, Perl, Python,.. This includes everything you need (and more) for GRAV development.
-[Linux Subsystem](https://medium.freecodecamp.org/setup-a-php-development-environment-on-windows-subsystem-for-linux-wsl-9193ff28ae83) is a great way to Run a linux-like environment on Windows
-Linux
-Many distributions of Linux already come with Apache and PHP built-in. If they're not, the distribution usually provides a package manager through which you can install them without much hassle. More advanced configurations should be investigated with the help of a good search engine.
-Apache Requirements
-Even though most distributions of Apache come with everything needed, for the sake of completeness, here is a list of required Apache modules:
+- [Laragon](https://laragon.org/) je portable (přenositená verze), izolovaného, rychlého a výkonného univerzálního běhového prostředí pro PHP, Node.js a další. Je to prostředí rychlé, odlehčené a snadno se používající s možností snadného rozšíření.
+- [XAMPP](https://www.apachefriends.org/index.html) přináší Apache, PHP a MySQL v jednom balíčku.
+- [EasyPHP](https://www.easyphp.org/) nabízí jednoduchý uživatelský balíček pro webhosting a také výkonnější vývojářskou verzi.
+- [MAMP for Windows](https://www.mamp.info/en/windows/) je to jeden z nejoblíbenějších balíčků pro Mac OS, nyní dostupný i ve Windows.
+- [IIS s PHP](https://php.iis.net/) je rychlý způsob ja provozovat PHP server na Windows.
+- [Linux Subsystem](https://medium.freecodecamp.org/setup-a-php-development-environment-on-windows-subsystem-for-linux-wsl-9193ff28ae83) je dobrá možnost jak provozovat linuxové prostředí ve Windows
 
-mod_rewrite
-mod_ssl (if you wish to run Grav under SSL)
-mod_mpm_itk_module (if you wish to run Grav under its own user account)
+*Linux*
+Mnoho linuxových distribucí již v základu má Apache server se zabudovaným PHP. Pokud ne, zkuste se podívat do repozitářů své distribuce a baíčeky jednoduše nainstalujte.
+
+## Dodatečné požadavky na webserver Apache
+Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme zmínit, že Grav potřebuje nějaké moduly, které musí v PHP být nainstalovánbay. Jde o tyto moduly:
+
+- mod_rewrite
+- mod_ssl (pokud chcete Grav provozovat na SSL alias na adres s https://)
+- mod_mpm_itk_module (pro popdoru uživatelských účtů v Gravu)
+
 You should also ensure you have AllowOverride All set in the <Directory> and/or <VirtualHost> blocks so that the .htaccess file processes correctly, and rewrite rules take effect.
 
 IIS Requirements

@@ -164,6 +164,27 @@ Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí
 
 # Instalace
 
+Instalace je poměrně triviální akce. Vlastně žádná instalace ani neexistuje. Ta úplně nejjednodušší spočívá v tom, že:
+- si stáhnete nejposlednější balíček z domovské stránky Gravu označený jako [Grav + Admin](https://getgrav.org/download/core/grav-admin/latest) a uložíte jej do nějaké složky na vašem lokálním disku.
+- soubor (pojmenovaný např. `grav-admin-v1.7.39.4.zip`) na lokálním disku rozbalte (alias dekomprimujte)
+- spusťte si FTP klienta a pomocí FTP protokolu přeneste všechny soubory z vzniklé složky do domovské složky na vašem webhostingu
+
+>Dejte si pozor, že jste stáhli soubor, který má v názvu slovo Admin, což indikuje, že součástí instalace je i Správcovský modul.
+
+Pak už stačí jen spustit internetový prohlížeč a zadat do něj adresu vašich stránek ve tvaru `www.mojesuperstranky.cz`.
+
+> Při instalaci se můžete setkat se čtyřmi typy balíčků:
+>- Balíček jen s Gravem, bez Správcovského modulu (např. `grav-v1.7.39.4.zip`)
+>- Aktualizační balíček s Gravem, obsahuje pouze změněné soubory k aktualizaci stávající instalace (např. `grav-update-v1.7.39.4.zip`)
+>- Balíček Gravu a Správcovského modulu (např. `grav-admin-v1.7.39.4.zip`)
+>- Balíček označený jako Skeleton, což je obvykle balíček s již předinstalovanými stránkami včetně šablony, článků a kompletního obsahu
+> Pro všechny je ale postup stejný - na svém počítači jej rozbalíte a soubory přenesete na webhosting  
+
+
+
+
+
+-------------------------
 Než spustíte instalaci, musíte nějakým způsobem stáhnout příslušný instalační balíček a uložit jej do kořenové složky vaší instalace běhového prostředí. Nejlepším začátečnickým řešením je stažení tzv. Skeletonu (česky asi Kostra), což je balíček obsahující vlastní GRAV ([Core](https://getgrav.org/downloads/)) nebo je v něm GRAV a Admin balíček ([Core + Admin](https://getgrav.org/downloads/)), případně se zde nachází i nějaká vytvořená šablona ([Template Skeleton](https://getgrav.org/downloads/skeletons)).
 
 V případě, že máte lokální běhové prostředí, přesuňte se do složky, kde běhové prostředí očekává web stránky a balíček tam rozbalte. Pak už jen stačí do prohlížeče zadat adresu vaší domény se stránkami, a GRAV sám pozná, zda byl nebo nebyl nainstalován a spustí příslušné instalační kroky.

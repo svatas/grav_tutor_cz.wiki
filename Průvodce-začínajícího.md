@@ -14,11 +14,11 @@ Podíváte-li se na [domovskou stránku projektu na GitHubu](https://github.com/
 
 The underlying architecture of Grav is built using well established and best-in-class technologies. This is to ensure that Grav is simple to use and easy to extend. Some of these key technologies include:
 
-## Klíčové vlastnosti
+# Klíčové vlastnosti
 
 Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 
-- Je napsán v programovacím jazyce [PHP](https://cs.wikipedia.org/wiki/PHP), 
+- Grav je napsán v programovacím jazyce [PHP](https://cs.wikipedia.org/wiki/PHP), 
 - Používá tzv. flatfile strukturu tj. data nejsou ukládána do databáze, ale do souborů v rámci souborového systému
 - Používá moderní technologie jako šablonovací systém [Twig](https://cs.wikipedia.org/wiki/Twig), značkovací jazyk [Markdown](https://cs.wikipedia.org/wiki/Markdown), formát [YAML](https://cs.wikipedia.org/wiki/YAML), komponenty frameworku [Symfony](https://cs.wikipedia.org/wiki/Symfony) a [Doctrine](https://cs.wikipedia.org/wiki/Doctrine_(PHP)).
 - Využívá optimalizovaný systém vyrovnávacích pamětí pro rychlejší zobrazování informací
@@ -33,21 +33,10 @@ Pokud se podíváme na klíčové vlastnosti, musíme zmínit především :
 - Rozšiřitelná funkčnost pomocí dodatečných doplňků včetně doplňku Správcovského aj.
 - Z dalších technologií je dobré ještě zmínit [CSS](https://cs.wikipedia.org/wiki/Kask%C3%A1dov%C3%A9_styly), [JavaScript](https://cs.wikipedia.org/wiki/JavaScript), [AJAX](https://cs.wikipedia.org/wiki/AJAX) a [HTML](https://cs.wikipedia.org/wiki/Hypertext_Markup_Language).
 
-There are many powerful open source CMS solutions for building complex websites. Some of the more commonly used ones are . The downside of these platforms is that they have a steep learning curve associated with them. This requires a significant amount of your time - and this may be the time that you do not have.
+Existuje samozřejmě mnoho aplikací redakčního systému. Od těch jednodušších až po řešení nabízející velmi komplexní stránky. některé jsou používány více, jiné méně. Někdy je však překážkou to, že naučit se je používat a využít plný potenciál, který aplikace nabízejí, se vám nemusí podařit, případně na některé stránky použijete zbytečně mocný nástroj. A prokousat se všemi nastaveními a optimalizacemi může být časově náročné. Často pak máte možnost doinstalovat ještě další rozšíření funkčnosti a další šablony vzhledu, což pak přináší další časový tlak si správně vybrat. A ve výsledku to zase může vést k tomu, že se vaše stránky z pohledu správy stanou složitější a náročnější a z dlouhodobého pohledu komplikovanější.
 
-These platforms provide a wealth of features and functionality that you can extend with a wide variety of open source and proprietary plug-ins and themes. These extensions and themes are themselves often feature-packed, requiring more knowledge and time on the part of the developer yet.
+Grav se s tím vypořádává trochu jinak. Jeho hlavní zájem je ihned zpřístupnit tvorbu obsahu a provést vás tvorbou struktury stránek. Ty úkony jsou vesměs jednoduché i při řešení komplexnějších problémů, nicméně stále máte plnou kontrolu nad celým procesem a to hned na několika úrovních. Samozřejmě, že i Grav přináší možnost instalace dodatečných rozšíření skrz přívětivé rozhraní a to v řádu sekund. Autoři se také snaží, aby všechny procesy byly pokud možno snadné a pochopitelné a aby vám pochopení a naučení se pracovat s Gravem nezabralo moc času.
 
-In the end, you often find yourself creating a website that requires many plugins and extensions from many different vendors. This can make your design overly complicated and difficult to maintain over the long term.
+Z tohoto pohledu je pak možné získat plně funkční internetové stránky s jednoduchou správou obsahu za poměrně krátký čas a při pohledu pod pokličku zjistíte, že i při té zdálivé jednoduchosti je Grav hodně pokročilý a mocný nástroj. 
 
-Grav tackles the problem differently. It focuses primarily on your content and turns your content structure into a navigable site. The underpinnings of Grav are simple, yet via extensive events, you have complete control over every step in the Grav workflow.
-
-This solution allows simple plugins to quickly and easily add powerful functionality. Using Grav also leads to a rapid development environment with an installation process that takes seconds, including a straightforward content creation method with a minimal learning curve. All of this contributes to making Grav friendly to the designer, the developer, and the end user.
-
-To get a basic site up-and-running requires minimal Web development experience. If you dig a little deeper, you will discover that there is very little Grav cannot accomplish.
-
-Grav Logos and Press Information
-You can find a summary about Grav, including Grav logos and press information, on our [media page](https://getgrav.org/media).
-
-The simplest way to navigate the documentation is to use the Previous and Next arrows ( | ) at the top of each page. You can see your progress represented by the check marks () in the sidebar.
-
-Found errors? Think you can improve this documentation? Simply click the  Edit link at the top of the page, and then the  icon on Github to make your changes.
+> Hned na úvod se také sluší zmínit, že díky použité technologii se Grav úplně nehodí na výkon požadující stránky nabízející tisíce článků milionům uživatelů na úrovni zpravodajského webu nebo rozsáhlého e-shopu. Na všechny ostatní úkoly se však Grav hodí skvěle.

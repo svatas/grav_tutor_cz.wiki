@@ -75,13 +75,13 @@ Jak již bylo zmíněno, Grav je postaven na obyčejných textových souborech, 
 
 A i když tedy technicky žádný web server nepotřebujete, je určitě lepší nějaký mít i když se jedná jen o lokální počítač. Vytvoření běhového prostředí je přitom vcelku jednoduché a je dostupné na mnoha platformách:
 
-## Běhové prostředí pro Mac
+## Běhová prostředí pro Mac
 - MacOS již v základní instalaci obsahuje Apache Web server a PHP, takže máte hotovo!
 - [MAMP/MAMP Pro](https://www.mamp.info/en/mac/) přináší Apache, MySQL a také PHP. Je to dobrá volba, protože můžete mít kontrolu nad verzemi PHP, které běží, v nastavování virtuálních hostitelů a dalších věcí jako je např. používání DNS apod.
 - [AMPPS](https://www.ampps.com/downloads) je software od Softaculous nabízející Apache, PHP, Perl, Python atd. Obsahuje tak všechno (a samozřejmě i více) co budete potřebovat pro tvorbu stránek v Gravu.
 - [Brew Apache/PHP](https://getgrav.org/blog/macos-mojave-apache-multiple-php-versions) je alternativní balíček, který přináší plně konfigurovatelnou instalaci běhového prostředí s různými verzemi PHP.
 
-*Windows*
+## Běhová prostředí pro Microsoft Windows
 - [Laragon](https://laragon.org/) je portable (přenositená verze), izolovaného, rychlého a výkonného univerzálního běhového prostředí pro PHP, Node.js a další. Je to prostředí rychlé, odlehčené a snadno se používající s možností snadného rozšíření.
 - [XAMPP](https://www.apachefriends.org/index.html) přináší Apache, PHP a MySQL v jednom balíčku.
 - [EasyPHP](https://www.easyphp.org/) nabízí jednoduchý uživatelský balíček pro webhosting a také výkonnější vývojářskou verzi.
@@ -89,8 +89,8 @@ A i když tedy technicky žádný web server nepotřebujete, je určitě lepší
 - [IIS s PHP](https://php.iis.net/) je rychlý způsob ja provozovat PHP server na Windows.
 - [Linux Subsystem](https://medium.freecodecamp.org/setup-a-php-development-environment-on-windows-subsystem-for-linux-wsl-9193ff28ae83) je dobrá možnost jak provozovat linuxové prostředí ve Windows
 
-*Linux*
-Mnoho linuxových distribucí již v základu má Apache server se zabudovaným PHP. Pokud ne, zkuste se podívat do repozitářů své distribuce a baíčeky jednoduše nainstalujte.
+## Běhová prostředí pro Linux
+Mnoho linuxových distribucí již v základu má Apache server se zabudovaným PHP. Pokud ne, zkuste se podívat do repozitářů své distribuce a balíčky jednoduše nainstalujte.
 
 ## Dodatečné požadavky na webserver Apache
 Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme zmínit, že Grav potřebuje nějaké moduly, které musí v PHP být nainstalovánbay. Jde o tyto moduly:
@@ -99,7 +99,7 @@ Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme z
 - mod_ssl (pokud chcete Grav provozovat na SSL alias na adres s https://)
 - mod_mpm_itk_module (pro popdoru uživatelských účtů v Gravu)
 
-You should also ensure you have AllowOverride All set in the <Directory> and/or <VirtualHost> blocks so that the .htaccess file processes correctly, and rewrite rules take effect.
+Také byste měli zajistit, že parametr `AllowOverride All` set in the <Directory> and/or <VirtualHost> blocks so that the .htaccess file processes correctly, and rewrite rules take effect.
 
 IIS Requirements
 Although IIS is considered a web server ready to run 'out-of-the-box', some changes need to be made.

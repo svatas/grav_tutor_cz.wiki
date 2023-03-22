@@ -99,7 +99,7 @@ Aby byla naše dokumentační zmínka o běhovém prostředí úplná, musíme z
 - mod_ssl (pokud chcete Grav provozovat na SSL alias na adres s https://)
 - mod_mpm_itk_module (pro popdoru uživatelských účtů v Gravu)
 
-Také byste měli zajistit, že parametr `AllowOverride All` set in the <Directory> and/or <VirtualHost> blocks so that the .htaccess file processes correctly, and rewrite rules take effect.
+Také byste měli zajistit, že parametr `AllowOverride All` bude nastaven v sekcích `<Directory>` a/nebo `<VirtualHost>` a zpracování souboru `.htaccess` bude korektní a přepisovací pravidla se aktivují.
 
 IIS Requirements
 Although IIS is considered a web server ready to run 'out-of-the-box', some changes need to be made.

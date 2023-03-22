@@ -134,7 +134,7 @@ Jako výchozí práva na soubory a složky potřebuje Grav práva `644` and `755
 
 I když bylo několikrát zmíněno, že Grav se používá v rámci prostředí internetového prohlížeče, chtěli bychom vám doporučit několik nástrojů před tím, než začnete pomocí uživatelského rozhraní vaše stránky spravovat. 
 
-*Textový editor*
+***Textový editor***
 
 Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostředí Gravu a to lokálně , na vašem počítači. V tiu chvíli oceníte tyto aplikace:
 
@@ -142,7 +142,7 @@ Občas je nutné nějaký soubor s konfigurací nebo textem upravit mimo prostř
 
 - [Pulsar](https://pulsar-edit.dev/download.html) - další pokročilý editor pro Microsoft Windows, Mac OS a Linux. Je to nástupce dnes již ukončeného projektu Atom, původně vyvíjeného na GitHubu. Je k dispozici zdarma a s širokým spektrem funkcí doplňků, podobně jako VS Code.
 
-*FTP klienti*
+***FTP klienti***
 
 Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí protokolu FTP. K tomu je zapotřebí mít vhodnou aplikaci. Existuje jich samozřejmě mnoho, některé jen pro určité platformy. Zmínime takové, které fungují na více z nich::
 

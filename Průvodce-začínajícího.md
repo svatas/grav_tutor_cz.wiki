@@ -162,3 +162,62 @@ Drtivá většina uživatel bude "instalovat" Grav na webhosting právě pomocí
 
 - [Double Commander](https://github.com/doublecmd/doublecmd/releases) - K dispozici pro MacOS Microsoft Windows i pro Linux. Je to dvoupanelový správce souborů s možností používání FTP protokolu. Je multiplatformní a zdarma.
 
+# Instalace
+
+Než spustíte instalaci, musíte nějakým způsobem stáhnout příslušný instalační balíček a uložit jej do kořenové složky vaší instalace běhového prostředí. Nejlepším začátečnickým řešením je stažení tzv. Skeletonu (česky asi Kostra), což je balíček obsahující vlastní GRAV ([Core](https://getgrav.org/downloads/)) nebo je v něm GRAV a Admin balíček ([Core + Admin](https://getgrav.org/downloads/)), případně se zde nachází i nějaká vytvořená šablona ([Template Skeleton](https://getgrav.org/downloads/skeletons)).
+
+V případě, že máte lokální běhové prostředí, přesuňte se do složky, kde běhové prostředí očekává web stránky a balíček tam rozbalte. Pak už jen stačí do prohlížeče zadat adresu vaší domény se stránkami, a GRAV sám pozná, zda byl nebo nebyl nainstalován a spustí příslušné instalační kroky.
+
+Abyste tytéž kroky provedli i v rámci nastavení vašeho hostingu, musíte to provést velmi podobně, ale jen trochu odlišnými prostředky. Naprosto klíčovou věcí je vzdálený přístup k vašemu vyhrazenému prostoru na hostingovém serveru. Ten je obvykle zprostředkován pomocí protokolu FTP. Hostingová firma vám zašle přihlašovací údaje tj. uživatelské jméno a heslo. Na vašem počítači si nainstalujte aplikaci, která vám umožní používat protokol FTP tzv. FTP klienta. Může se jednat o samostatnou aplikaci (např. Filezilla, WinSCP nebo třeba Cyberduck), případně správce souborů s podporou FTP (Total Commander, Double Commander, Krusader apod.) a pomocí aplikace se s pomocí přihlašovacích údajů přihlašte k vašemu serveru. Uvidíte strukturu složek.
+
+Dalším krokem je rozbalit stažený instalační balíček do nějaké složky na vašem počítači. Obsah této nově vytvořené složky pak přeneste pomocí FTP klienta do kořenové složky vašeho hostingu. A pak už je to zase stejné – do internetového prohlížeče zadejte adresu vašich stránek (něco jako [www.mojesuperdomena.cz](http://www.mojesuperdomena.cz/)) a GRAV automaticky spustí instalaci.
+
+Prvním krokem instalace je ověření, že vaše běhové prostředí splňuje všechny nezbytné podmínky, abyste zde mohli GRAV provozovat. Pokud instalační proces shledá, že některé parametry nesplňují to, co GRAV očekává, informuje vás o tom.
+
+**Obrázek – parametry instalace**
+
+Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte zakoupenou službu hostingu, kontaktujte jejich podporu a domluvte s nimi nápravu. Jakékoliv chyby, které vám instalátor oznámí totiž opravdu souvisí s běhovým prostředím, které nemáte z pozice klienta možnost ovlivnit. Neexistuje žádná možnost, že byste požadavky ignorovali, GRAV vám v tomto případě nepoběží. Pokud to bude překážkou na straně hostingu, musíte asi přejít jinam.
+
+Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a GRAV vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Spravcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše. Proto volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
+
+**Obrázek – obrazovka s údaji o uživateli při prvotní inicializaci**
+
+>Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají.
+
+
+Pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
+
+**Obrázek – výchozí vzhled GRAVu po instalaci CORE+Admin balíčku**
+
+Chcete trochu GRAV magie? Jakoukoliv instalaci GRAVu (třeba kamarádovy stránky), ke které se dostanete, můžete replikovat na váš web velmi jednoduše. Jen zkopírujte všechny složky, ve kterých GRAV sídlí a přeneste je na váš web. Není zapotřebí nikde nic nastavovat, funguje to „samo" od první chvíle.
+
+Gratuluji, právě jste využili balíček, který nazýváme Skeleton tj. kompletní systém v nainstalované podobě a odkudkoliv. Na druhou stranu sehnat někoho, kdo používá GRAV a kdo bude ochoten vám předat kopii své webové prezentace, asi nebude také úplně jednoduché. Primárně kvůli tomu, že GRAV není zdaleka tak rozšířen, jak by si zasloužil, ale také kvůli tomu, že když někdo investuje spoustu času do svých stránek se nebude chtít „dělit" a je to logické. Píšu o tom hlavně proto, aby bylo vidět, jak je to i přesto snadné.
+
+# Správa
+
+Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně důležitější věcí, je možnost provádění úprav. Tady se opět projeví jedna ze základních příjemných vlastností redakčních systémů. Pro správu a provádění úprav stránek vůbec nepotřebujete nějaký externí textový editor. Vlastně jen přepnete vaše stránky do speciálního módu pro správu. Slouží k tomu tzv. Správcovský doplněk (Admin plugin), který je vlastně základem toho, že má GRAV tak dobrou reputaci. Abyste se do speciálního módu pro správu dostali, musíte zvolit ten správný odkaz. Správa je dostupná pomocí klíčového slova ADMIN přidaného na konec adresního řádku. Pokud sídlí vaše stránky na adrese [www.mojesuperdomena.cz](http://www.mojesuperdomena.cz/) stačí nakonec přidat řetězec /admin. Odkaz pak vypadá např. [www.mojesuperdomena.cz/admin](http://www.mojesuperdomena.cz/admin).
+
+**Obrázek – Přihlašovací obrazovka do Správcovské části**
+
+Je jasné, že do Správcovské části se nedostanete jen tak, že znáte ten správný odkaz. Potřebujete znát ještě uživatelské jméno hlavního správce (anglicky Super Admin) a také heslo. Teprve až po jejich zadání a kliknutí na tlačítko Přihlásit (anglicky Login) se před vámi objeví rozhraní správcovské části. Uživatelské jméno a heslo definujete právě při tom prvotním kroku inicializace, proto je důležité si jméno a heslo zapamatovat.
+
+>Člověk je tvor omylný a tak se může snadno stát, že jste si nezapamatovali uživatelské jméno a heslo. Pokud trpíte ztrátou paměti menší, můžete snadno zjistit jméno právě založeného uživatele a pak už stačí jen zadat heslo. Pomocí FTP přístupu (nebo pokud provozujete GRAV na lokálním serveru s plným přístupem němu) se přesuňte do složky /users a podívejte se, jaký soubor s příponou yaml se tam vyskytuje. Co je před tečkou, je uživatelské jméno. V našem případě tam bude spravce.yaml. Pokud však neznáte heslo, existuje jen jediná možnost – vymazání tohoto souboru. Po příchodu na stránku se znovu objeví obrazovka s možností zadání parametrů účtu hlavního správce. Dejte si však pozor na to, že kdokoliv, kdo na vaše stránky přijde a zavítal by na stránku správcovské části, by mohl ten účet založit také. Proto by mezi vymazánmí souboru a přechodem k vygenerování účtu znovu měla uplynout co nejkratší doba, abyste „záškodníka" eliminovali.
+
+**Obrázek – Úvodní obrazovka Správcovské části**
+
+## Obhlídka správcovského rozhraní
+
+Správcovský modul (také někdy Admin modul) je rozšíření redakčního systému GRAV, které do líbivého grafického rozhraní přináší funkce pro správu stránek bez nutnosti přímé editace souborů uložený v souborovém systému. Je vytvořen tak, aby i naprostý začátečník mohl velmi jednoduše přidávat obsah. Jde tedy o zpostředkování nástroje pro správu obsahu tak, aby se uživatel soustředil na obsah a ne na způsoby, jak jej na stránky dostat.
+
+>Pokud jste pokročilý uživatel a nechcete se správcovským modulem zabývat, stále máte možnost upravovat stránky a konfiguraci ručně a přímo v příslušných souborech.
+
+## Jaké základní funkce modul nabízí?
+- Přihlašování pomocí existujícíh uživatelských účtů a zároveň správu těchto účtů
+- Aktualizace jádra GRAVu a nainstalovaných doplňků
+- Zálohování
+- Normální a Expertní mód úprav obsahu (editace skrz editor nebo práce s YAML soubory)
+- Přidávání/Úpravy a správa stránek/článků s obsahem
+- Správu médií (obrázků a videí např.)
+- Práci s grafickými vzhledy stránek (tzv. Témata)
+- Základní správu uživatelských přístupů (tzv. ACL)
+- Instalaci a správu doplňků

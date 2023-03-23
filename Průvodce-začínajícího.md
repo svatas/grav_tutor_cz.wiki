@@ -187,13 +187,16 @@ Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině př
 
 ![Grav - Správcovský modul : Nový uživatel](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-novyuzivatel.png)
 
-**Obrázek – obrazovka s údaji o uživateli při prvotní inicializaci**
+**Obrazovka s údaji o uživateli při prvotní inicializaci**
 
 >Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají.
 
 Pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
+![Grav : Výchozí vzhled po instalaci](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-vychozi_vzhled.jpeg)
 
-**Obrázek – výchozí vzhled Gravu po instalaci CORE+Admin balíčku**
+**Výchozí vzhled Gravu po instalaci CORE+Admin balíčku**
+
+To, co vidíte, je výchozí vzhled, který je strohý a neměl by vás vystrašit. V rámci zachování jednoduchosti je prvotní vzhled poměrně minimalistický, ale vzápětí si ukážeme, jak vzhled změnit.
 
 >Chcete trochu Grav magie? Jakoukoliv instalaci Gravu (třeba kamarádovy stránky), ke které se dostanete, můžete replikovat na váš web velmi jednoduše. Jen zkopírujte všechny složky, ve kterých Grav sídlí a přeneste je na váš web. Není zapotřebí nikde nic nastavovat, funguje to „samo" od první chvíle. Gratuluji, právě jste využili balíček, který nazýváme Skeleton tj. kompletní systém v nainstalované podobě a odkudkoliv. Na druhou stranu sehnat někoho, kdo používá Grav a kdo bude ochoten vám předat kopii své webové prezentace, asi nebude také úplně jednoduché. Primárně kvůli tomu, že Grav není zdaleka tak rozšířen, jak by si zasloužil, ale také kvůli tomu, že když někdo investuje spoustu času do svých stránek se nebude chtít „dělit" a je to logické. Píšu o tom hlavně proto, aby bylo vidět, že je to snadné a hodně to ulehčuje třeba přechod k jinému poskytovateli webhostingu nebo je na tom založeno zálohování.
 

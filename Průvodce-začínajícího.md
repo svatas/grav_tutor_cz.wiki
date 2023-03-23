@@ -202,7 +202,7 @@ To, co vidíte, je výchozí vzhled, který je strohý a neměl by vás vystraš
 
 # Správa pomocí Správcovského modulu
 
-Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně důležitější věcí, je možnost provádění úprav. Tady se opět projeví jedna ze základních příjemných vlastností redakčních systémů. Pro správu a provádění úprav stránek vůbec nepotřebujete nějaký externí textový editor. Vlastně jen přepnete vaše stránky do speciálního módu pro správu. Slouží k tomu tzv. Správcovský doplněk (Admin plugin), který je vlastně základem toho, že má GRAV tak dobrou reputaci. Abyste se do speciálního módu pro správu dostali, musíte zvolit ten správný odkaz. Správa je dostupná pomocí klíčového slova ADMIN přidaného na konec adresního řádku. Pokud sídlí vaše stránky na adrese [www.mojesuperdomena.cz](http://www.mojesuperdomena.cz/) stačí nakonec přidat řetězec /admin. Odkaz pak vypadá např. [www.mojesuperdomena.cz/admin](http://www.mojesuperdomena.cz/admin).
+Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně důležitější věcí, je možnost provádění úprav. Tady se opět projeví jedna ze základních příjemných vlastností redakčních systémů. Pro správu a provádění úprav stránek vůbec nepotřebujete nějaký externí textový editor. Vlastně jen přepnete vaše stránky do speciálního módu pro správu. Slouží k tomu tzv. Správcovský modul (Admin panel), který je vlastně základem toho, že má Grav tak dobrou reputaci. Abyste se do speciálního módu pro správu dostali, musíte zvolit ten správný odkaz. Správa je dostupná pomocí klíčového slova ADMIN přidaného na konec adresního řádku. Pokud sídlí vaše stránky na adrese [www.mojesuperdomena.cz](http://www.mojesuperdomena.cz/) stačí nakonec přidat řetězec /admin. Odkaz pak vypadá např. [www.mojesuperdomena.cz/admin](http://www.mojesuperdomena.cz/admin).
 
 **Obrázek – Přihlašovací obrazovka do Správcovské části**
 
@@ -228,3 +228,48 @@ Správcovský modul (také někdy Admin modul) je rozšíření redakčního sys
 - Práci s grafickými vzhledy stránek (tzv. Témata)
 - Základní správu uživatelských přístupů (tzv. ACL)
 - Instalaci a správu doplňků
+
+# Základní konfigurace - obecně
+Ihned po instalaci se jistě začnete zajímat o to, jaké volby a parametry máte ve své instalaci redakčního systému Grav nastaveny. V následujícím textu se podíváme na dostupné položky.
+
+>Následující popis vychází z poslední dostupné verze v březnu 2023, která je označena jako 1.7.39.4 a správcovský modul má číslo 1.10.40. Předpokládám, že novější verze z něj budou vycházet a že se občas mohou objevit nějaké změny.
+
+Nejprve k rozložení na úvodní obrazovce, anglicky označené jako Dashboard. Pokud se na ni podíváte, uvidíte 6 základních bloků:
+- V levé části (1) se nachází Nabídka
+- V horní liště (2) najdete Titulek stránky a nabídku s tlačítky
+- V bloku (3) nazvaném, anglicky Maintenance najdete  informace a funkce spojené se zálohováním vašich stránek
+- V bloku (4) nazvaném Statistics najdete statistiky přístupů na vaše stránky
+- V bloku Notifications (5) najdete zprávy ohledně aktualizací Gravu
+- V bloku News Feed (6) najdete titulky zpráv ze sekce [Blog](https://getgrav.org/blog) na domovské stránce Gravu
+
+Ve výchozím stavu je vše anglicky, pokud chcete přepnout do češtiny, dá se to udělat následujícími kroky:
+- Na úvodní obrazovce vlevo klikněte na profil uživatele
+- Z rozbalovacího seznamu Language vyberte hodnotu Czech
+- Klikněte na tlačítko Save
+
+Dojde k přepnutí rozhraní do češtiny. Aby se aktivovalo, musíte se odhlásit a přihlásit.
+
+## Záložka System
+### Položka Content
+### Položka Languages
+### Položka HTTP Headers
+### Položka Markdown
+### Položka Caching
+### Položka Twig Templating
+### Položka Assets
+### Položka Error Handler
+### Položka Debugger
+### Položka Media
+### Položka Session
+### Položka Advanced
+## Záložka Site
+### Položka Defaults
+### Položka Page Summary
+### Položka Metadata
+### Položka Redirects and Routes
+## Záložka Media
+## Záložka Info
+
+
+
+

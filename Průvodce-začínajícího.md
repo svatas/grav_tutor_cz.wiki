@@ -185,6 +185,8 @@ Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte
 
 Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a Grav vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Správcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše. Proto volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
 
+![Grav - Správcovský modul : Nový uživatel](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-novyuzivatel.png)
+
 **Obrázek – obrazovka s údaji o uživateli při prvotní inicializaci**
 
 >Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají.

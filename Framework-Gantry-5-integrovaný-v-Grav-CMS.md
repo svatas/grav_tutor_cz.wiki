@@ -37,4 +37,27 @@ Navíc kolekce mají i další, některé jsou rovněž placené.
 
 V zásadě platí, že šablony vzhledu mění vzhled, ale pomocí doplňků zvaných Particle/Atom můžete funkčnost a vzhled značně přizpůsobit a přetvořit.
 
+# Jak framework nainstalovat?
+Framework Gantry není součástí standardní instalace Gravu (ani v balíčku Core, ani v Core + Admin), musí se doinstalovat zvlášť. To můžete provést dvěma způsoby :
+- Stažením tzv. Skeletonu se šablonou podporující Gantry 5, to je preferovaný způsob. Instalaci pak můžete provést tak, že :
+ - Stáhněte si Skeleton balíček s šablonou na Gantry 5 (např. balíček grav-skeleton-helium-site-x.x-x.zip ze stránky https://github.com/gantry/gantry5/releases/)
+ - Rozbalte si jej někde do složky na vašem počítači
+ - Přeneste veškerý obsah na váš webhosting pomocí FTP protokolu/do složky běhového prostředí na vašem počítači
+ - Spusťte internetový prohlížeč a přejděte na adresu vašeho webhostingu (např. [www.mojesuperstranka.cz](http://www.mojesuperstranka.cz/)) nebo pokud běží z lokálního počítače, tak např. na adresu http://localhost/
+ - Vyplňte údaje pro založení účtu Supersprávce
+ - Přejděte do správcovské části vašich stránek (např. [www.mojesuperstránka.cz/admin](http://www.xn--mojesuperstrnka-yjb.cz/admin))
+- Instalací doplňku Gantry 5 s využitím správce doplňků ve správcovské části stránek a následně instalací šablony s podporou Gantry 5
+ - Spusťte internetový prohlížeč a přejděte na adresu vašeho webhostingu (např. [www.mojesuperstranka.cz](http://www.mojesuperstranka.cz/)/admin) nebo pokud běží z lokálního počítače, tak např. na adresu http://localhost//admin
+ - Přihlašte se jako Supersprávce
+ - Z nabídky zvolte Plugins (Doplňky) - Add (Přidat)
+ - Do řádku Filter (Filtr) zadejte Gantry
+ - Klikněte na tlačítko Install
+ - Potvrďte tlačítkem Continue (Pokračovat) a počkejte do konce instalace
+ - V nabídce klikněte na volbu Themes (Šablony)
+ - Klikněte na tlačítko Add (Přidat)
+ - Do řádku Filter (Filtr) zadejte Helium
+ - Klikněte na tlačítko Install (Nainstalovat)
+ - Potvrďte tlačítkem Continue (Pokračovat) a počkejte do konce instalace
+ - Aktivujte šablonu kliknutím na tlačítko Activate Helium (Povolit Helium)
+
 

@@ -16,16 +16,25 @@ Gantry 5 je docela odladěný doplněk, který ale významným způsobem mění 
 V RocketTheme se rozhodli na to jít jinak. Chtěli uživatelům dát do ruky mocný nástroj, který by nebyl tak "programátorský" a umožnil udělat maximum úprav pomocí uživatelského rozhraní bez nutnosti vidět nějakou řádku kódu. A můžeme říci, že 98% procent standardních operací se šablonou vzhledu opravdu provedete ve správcovském rozhraní Gravu bez nutnosti využití zmíněných pokročilých textových editorů.
 
 # Kdo Gantry 5 používá?
-Zásadní věc hned na úvod - již existující šablonu, kterou si stáhnete do Gravu pomocí integrovaného instalátoru do správcovské části, nelze nějak jednoduše převést na Gantry framework. Šablona musí být od základu vytvořena v Gantry 5. To se asi nejvíce odráží v tom, kolik šablon vzhledu je k dispozici. 
+Zásadní věc hned na úvod - již existující šablonu, kterou si stáhnete do Gravu pomocí integrovaného instalátoru do správcovské části, nelze nějak jednoduše převést na Gantry framework. Šablona musí být od základu vytvořena v Gantry 5. To se asi nejvíce odráží v tom, [kolik šablon vzhledu](https://www.n8solutions.host/gantry-templates) je k dispozici. 
 Na výběr máte:
 - stránku projektu [Gantry](https://gantry.org/downloads). K dispozici jsou celkem [2 šablony](https://gantry.org/downloads#grav) a to Helium a Hydrogen. Obě jsou zdarma.
 - stránka [RocketTheme](https://rockettheme.com/grav/themes). K dispozici je několik desítek šablon, jsou však placené tj. k jejich použití musíte získat licenci, dostupnou až po zaplacení. Buď jednorázový poplatek v ceně desítek EUR nebo formou ročního předplatného, kdy si můžete stáhnout libovolnou šablonu a nasadit ji na vaše stránky.
 
 # Obecné vlastnosti frameworku Gantry 5
 Věcí, kterou vás framework zaujme, je neskutečné množství nastavení a přizpůsobení vzhledu vašim potřebám a to vše bez nutnosti aktivně znát umístění všech potřebných konfiguračních souborů a parametrů v nich. Ke všemu existuje přehledné uživatelské rozhraní. Pokud se naučíte využívat výhod frameworku, jakákoliv další šablona na něm vystavěná se vám bude snadno přizpůsobovat - zásady jsou stejné.
-Další překvapivou vlastností jsou možnosti rozšíření funkčnosti. Jistě Grav podporuje doplňky s novými funkcemi jako jsou například komentáře pod články, kalendáře nebo integrování tabulky kurzů z České národní banky. Ale rozšíření pro Gantry 5 přinášejí nové funkce jako modul (či blok) integrované galerie obrázků, lišta s proklikem na sociální sítě nebo třeba integrovaná mapa z OpenStreetMap projektu. V termonologii frameworku Grav se takovým doplňkům říká Particle.
+Další překvapivou vlastností jsou možnosti rozšíření funkčnosti. Jistě Grav podporuje doplňky s novými funkcemi jako jsou například komentáře pod články, kalendáře nebo integrování tabulky kurzů z České národní banky. Ale rozšíření pro Gantry 5 přinášejí nové funkce jako modul (či blok) integrované galerie obrázků, lišta s proklikem na sociální sítě nebo třeba integrovaná mapa z OpenStreetMap projektu. V termonologii frameworku Grav se takovým doplňkům říká Particle. Pokud jsou nevisuální (integrace dodatečných knihoven apod.) říká se jim Atom.
 Hodně se zde využívá metody Drag&Drop, kdy myší přetahujete jednotlivé bloky na stránce a původní šablonu tak můžete změnit k nepoznání a to pouhým použitím myši, bez nutnosti změn v kódu šablony vzhledu. Proto se můžete velmi snadno odpíchnout od šablony Helium nabízené zdarma a dobrat se kýženého výsledku poměrně rychle a snadno.  
-Navíc jsou k dispozici knihovny doplňků zdarma. Už základní sada v rámci šablony Helium je poměrně obsáhlá. K dalším se dostanete buď v rámci placených šablon RocketTheme nebo se dají zdarma stáhnout i ze stránky [InspireTheme](https://www.inspiretheme.com/blog/freebies/28-gantry-5-particles-freebies) nebo [JoomLead](https://joomlead.com/gantry-5-particles/). Navíc obě kolekce mají i další, které jsou rovněž placené.
-V zásadě platí, že šablony vzhledu mění vzhled, ale pomocí doplňků zvaných Particle můžete funkčnost značně přizpůsobit.
+Navíc jsou k dispozici [knihovny doplňků](https://www.n8solutions.host/gantry-particles) zdarma. 
+- Už základní sada v rámci šablony [Helium](https://gantry.org/downloads#grav) je poměrně obsáhlá. 
+- K dalším se dostanete v rámci placených šablon [RocketTheme](https://rockettheme.com/forum/attachment/151952/particles_list.pdf)
+- dají se zdarma stáhnout ze stránky
+  - [InspireTheme](https://www.inspiretheme.com/blog/freebies/28-gantry-5-particles-freebies) 
+  - [JoomLead](https://joomlead.com/gantry-5-particles/)
+  - [Gantry5Particles](https://gantry5particles.com/) 
+
+Navíc kolekce mají i další, některé jsou rovněž placené.
+
+V zásadě platí, že šablony vzhledu mění vzhled, ale pomocí doplňků zvaných Particle/Atom můžete funkčnost a vzhled značně přizpůsobit a přetvořit.
 
 

@@ -39,14 +39,14 @@ V zásadě platí, že šablony vzhledu mění vzhled, ale pomocí doplňků zva
 
 # Jak framework nainstalovat?
 Framework Gantry není součástí standardní instalace Gravu (ani v balíčku Core, ani v Core + Admin), musí se doinstalovat zvlášť. To můžete provést dvěma způsoby :
-- Stažením tzv. Skeletonu se šablonou podporující Gantry 5, to je preferovaný způsob. Instalaci pak můžete provést tak, že :
+- Stažením tzv. Skeletonu se šablonou podporující Gantry 5, to je preferovaný způsob, pokud začínáte úplně od začátku tzv. na zelené louce. Instalaci pak můžete provést tak, že :
   - Stáhněte si Skeleton balíček s šablonou na Gantry 5 (např. balíček grav-skeleton-helium-site-x.x-x.zip ze stránky https://github.com/gantry/gantry5/releases/)
   - Rozbalte si jej někde do složky na vašem počítači
   - Přeneste veškerý obsah na váš webhosting pomocí FTP protokolu/do složky běhového prostředí na vašem počítači
   - Spusťte internetový prohlížeč a přejděte na adresu vašeho webhostingu (např. [www.mojesuperstranka.cz](http://www.mojesuperstranka.cz/)) nebo pokud běží z lokálního počítače, tak např. na adresu http://localhost/
   - Vyplňte údaje pro založení účtu Supersprávce
   - Přejděte do správcovské části vašich stránek (např. [www.mojesuperstránka.cz/admin](http://www.xn--mojesuperstrnka-yjb.cz/admin))
-- Instalací doplňku Gantry 5 s využitím správce doplňků ve správcovské části stránek a následně instalací šablony s podporou Gantry 5
+- Instalací doplňku Gantry 5 s využitím správce doplňků ve správcovské části stránek a následně instalací šablony s podporou Gantry 5, pokud již nějaké stránky máte a chcete existující obsah "transformovat" do Gantry 5 šablony.
   - Spusťte internetový prohlížeč a přejděte na adresu vašeho webhostingu (např. [www.mojesuperstranka.cz](http://www.mojesuperstranka.cz/)/admin) nebo pokud běží z lokálního počítače, tak např. na adresu http://localhost//admin
   - Přihlašte se jako Supersprávce
   - Z nabídky zvolte Plugins (Doplňky) - Add (Přidat)

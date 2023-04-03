@@ -47,6 +47,8 @@ Framework Gantry není součástí standardní instalace Gravu (ani v balíčku 
   - Vyplňte údaje pro založení účtu Supersprávce
   - Přejděte do správcovské části vašich stránek (např. [www.mojesuperstránka.cz/admin](http://www.xn--mojesuperstrnka-yjb.cz/admin))
 - Instalací doplňku Gantry 5 s využitím správce doplňků ve správcovské části stránek a následně instalací šablony s podporou Gantry 5, pokud již nějaké stránky máte a chcete existující obsah "transformovat" do Gantry 5 šablony.
+_Bavíme se pouze o obsahu, nikoliv o převodu z ne-Gantry5 šablony na Gantry5 šablonu. Takhle jednoduše to nejde, respektive nejde to vůbec._
+
   - Spusťte internetový prohlížeč a přejděte na adresu vašeho webhostingu (např. [www.mojesuperstranka.cz](http://www.mojesuperstranka.cz/)/admin) nebo pokud běží z lokálního počítače, tak např. na adresu http://localhost//admin
   - Přihlašte se jako Supersprávce
   - Z nabídky zvolte Plugins (Doplňky) - Add (Přidat)

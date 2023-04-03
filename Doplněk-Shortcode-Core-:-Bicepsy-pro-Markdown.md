@@ -28,6 +28,21 @@ Jeden příklad místo stránek textu:
 
 - právě jste použili značky formátu Shortcode!
 
-Velkou výhodou je, že psaní značek není nijak komplikované a snadno si je zapamatujete. 
+Velkou výhodou je, že psaní značek není nijak komplikované a snadno si je zapamatujete.
+
+# Vybrané značky
+Cílem tohoto textu není podat vyčerpávající popis možností, k tomu slouží podrobná dokumentace, kterou najdete na [domovské stránce doplňku](https://github.com/getgrav/grav-plugin-shortcode-core). Zaměříme se jen na několik zajímavých, ale pokud pochopíte, jak se značkami pracovat, nastudovat si další nebude takový problém.
+
+## Základní formátovací značky
+### Podtržení - [u] a [/u]
+`Tento text [u]bude podtržený[/u]`
+
+### Velikost písma - [size=xx] a [/size]
+`Tento text [size=30]bude větší než ten okolní[/size]`
+
+### Velikost písma - [size=xx] a [/size]
+`Tento text [size=30]bude větší než ten okolní[/size]`
+
+
 
 

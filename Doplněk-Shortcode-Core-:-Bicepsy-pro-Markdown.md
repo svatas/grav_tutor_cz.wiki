@@ -18,13 +18,9 @@ Tento model dodatečných značek nebo zjednodušeného značkovacího jazyka se
 Je to velmi jednoduché. V Markdownu píšete texty jako obvykle a když se rozhodnete pro zvláštní formátování, použijete příslušnou značku, která bude později při reprodukování stránky s obsahem transponována do definovaného kódu.
 
 Jeden příklad místo stránek textu:
-- do článku textu zadejte např. tyto řádky:
-
-`[left]Tento text je zarovnaný vlevo.[/left]`
+- do článku textu zadejte např. tento řádek:
 
 `[center]Tento text je zarovnaný doprostřed.[/center]`
-
-`[right]Tento text je zarovnaný vpravo.[/right]`
 
 - právě jste použili značky formátu Shortcode!
 
@@ -34,15 +30,63 @@ Velkou výhodou je, že psaní značek není nijak komplikované a snadno si je 
 Cílem tohoto textu není podat vyčerpávající popis možností, k tomu slouží podrobná dokumentace, kterou najdete na [domovské stránce doplňku](https://github.com/getgrav/grav-plugin-shortcode-core). Zaměříme se jen na několik zajímavých, ale pokud pochopíte, jak se značkami pracovat, nastudovat si další nebude takový problém.
 
 ## Základní formátovací značky
-### Podtržení - [u] a [/u]
+### Podtržení
 `Tento text [u]bude podtržený[/u]`
 
-### Velikost písma - [size=xx] a [/size]
+### Velikost písma
 `Tento text [size=30]bude větší než ten okolní[/size]`
 
-### Velikost písma - [size=xx] a [/size]
-`Tento text [size=30]bude větší než ten okolní[/size]`
+### Zarovnání textu - vlevo, na střed a vpravo
 
+`[left]Tento text je zarovnaný vlevo.[/left]`
 
+`[center]Tento text je zarovnaný doprostřed.[/center]`
 
+`[right]Tento text je zarovnaný vpravo.[/right]`
 
+### Text ve sloupcích
+Používají se otevírací a uzavírací značky [columns] a [/columns]
+
+`[columns]`
+`Titulek`
+
+`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
+`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
+`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
+`consequat.`
+
+`Duis aute irure dolor in reprehenderit in voluptate velit esse`
+`cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non`
+`proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`
+
+`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
+`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
+`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
+`consequat.`
+`[/columns]`
+
+Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
+- count= definuje počet sloupců (v příkladu 3)
+- width= definuje šířku sloupce (v příkladu 200 pixelů)
+- gap= definuje mezeru mezi sloupci (v příkladu 30 pixelů)
+- rule= definuje šířku oddělovací čáry (1 pixel), její styl (dotted tj. tečkovaná) a barvu (930 v Hexa)
+
+>Pokud vás zajímá více o formátování čar, podívejte se do obecné reference v CSS např. v [textu zde](https://www.w3schools.com/Css/css_border.asp).
+
+[columns count=3 width=200px gap=30px rule="1px dotted #930"]
+### Headline
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+consequat.
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse
+cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+consequat.
+[/columns]

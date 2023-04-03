@@ -73,20 +73,35 @@ Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
 
 >Pokud vás zajímá více o formátování čar, podívejte se do obecné reference v CSS např. v [textu zde](https://www.w3schools.com/Css/css_border.asp).
 
-[columns count=3 width=200px gap=30px rule="1px dotted #930"]
-### Headline
+`[columns count=3 width=200px gap=30px rule="1px dotted #930"]`
+`Titulek`
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-consequat.
+`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
+`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
+`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
+`consequat.`
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse
-cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+`Duis aute irure dolor in reprehenderit in voluptate velit esse`
+`cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non`
+`proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-consequat.
-[/columns]
+`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
+`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
+`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
+`consequat.`
+`[/columns]`
+
+### Zabezpečení e-mailových adres proti vykrádání
+Abyste zabránili tomu, že automatičtí roboti budou prohlížet vaše stránky a hledat všechny dostupné e-mailové adresy, které pak následně budou vkládat do databází a prodávat je k dalšímu reklamnímu "využití", můžete je pomocí Shortcode ochránit. 
+
+Používá se dvojice značek [safe-email] a [/safe-emial] s možností parametrizace. K dispozici je několik parametrů:
+
+- `autolink` převede e-mailovou adresu na odkaz 
+- `icon` umožní zobrazit příslušnou ikonu ze sady font-awesome pro zobrazení obrázku e-maiolvé adresy 
+- `subject` je volbou textu předmětu, který bude předvyplněn a zobrazen v poštovním klientovi, pokud uživatel klikne na adresu
+
+Všechny parametry jsou volitelné.
+
+`[safe-email autolink="true" icon="envelope-o" subject="Předmět zprávy - zpětná vazba"]uživatel@mojesuperstranka.cz[/safe-email]`
+
+

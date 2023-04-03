@@ -104,4 +104,23 @@ Všechny parametry jsou volitelné.
 
 `[safe-email autolink="true" icon="envelope-o" subject="Předmět zprávy - zpětná vazba"]uživatel@mojesuperstranka.cz[/safe-email]`
 
+### Barevný blok
+Velmi povedená možnost vytvořit v textu barevný blok pomocí značek `[notice]` a `[/notice]`:
+
+`[notice]`
+`Tohle je velmi důležitá poznámka, kterou nesmíte přehlédnout`
+`[/notice]`
+
+Podobu upozornění můžete ještě formátovat pomocí parametrů:
+
+ - `note` : poznámka
+ - `info` : informace
+ - `warning` : upozornění
+ - `tip` : tip
+
+Do první značky jen přidáte typ poznámky a ta se příslušně naformátuje:
+
+`[notice=warning]`
+`Pozor, data na vašem pevném disku budou kompletně vymazána!`
+`[/notice]`
 

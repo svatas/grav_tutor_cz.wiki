@@ -1,18 +1,19 @@
 # Komu je následující text určen?
 
-Pokud v redakčním systému [Grav](https://getgrav.org) vytváříte např. blog nebo vlastně stačí psát jen nějaké články, poměrně brzy zjistíte, že co se týká možností psaní textu, jsem při psaní omezení syntaxí [Markdown](https://www.markdownguide.org/getting-started/) a pokud si Grav přenastavíte, můžete využívat i syntaxi [Markdown Extra](https://michelf.ca/projects/php-markdown/extra/). Pomocí jednoduše instalovatelného doplňku s názvem [Shortcode Core](https://github.com/getgrav/grav-plugin-shortcode-core) však můžete Markdown "rozšířit" o několik dalších klíčových slov a dosáhnout při psaní textu v článcích mnohem zajímavějších výsledků. Text je proto určen všem, kteří si do své instalace Gravu přidali i doplněk Shortcode Core (nebo ho na základě tohoto textu teprve nainstalují). Následující text jim vysvětlí, co instalací nového získali.
+Pokud v redakčním systému [Grav](https://getgrav.org) vytváříte např. blog nebo vlastně stačí psát jen nějaké články, poměrně brzy zjistíte, že co se týká možností psaní textu, jste při psaní omezení syntaxí [Markdown](https://www.markdownguide.org/getting-started/) a pokud si Grav přenastavíte, můžete využívat i syntaxi [Markdown Extra](https://michelf.ca/projects/php-markdown/extra/). Pomocí jednoduše instalovatelného doplňku s názvem [Shortcode Core](https://github.com/getgrav/grav-plugin-shortcode-core) však můžete Markdown "rozšířit" o několik dalších klíčových slov a dosáhnout při psaní textu v článcích mnohem zajímavějších výsledků. Text je proto určen všem, kteří si do své instalace Gravu přidali i doplněk Shortcode Core (nebo ho na základě tohoto textu teprve nainstalují). Následující text jim vysvětlí, co nového instalací získali.
 
 # Instalace
 Instalace doplňku je v podstatě triviální a neliší se od instalace jakéhokoliv jiného doplňku:
+- Přihlašte se do Správcovské části vašich stránek (tedy do rozhraní tzv. Správcovského doplňku na adrese www.mojesuperstranka.cz/admin)
 - Z nabídky zvolte položku Doplňky (Plugins) - Přidat (Add)
 - Najděte doplněk s názvem Shortcode Core
 - Klikněte na tlačítko Instalovat (Install)
 
-Doplněk se nainstaluje a je ihned k dispozici. Jeho aktivace se v rozhraní Gravu při psaní článků nijak neprojevía to může být pro začátečníky matoucí.
+Doplněk se nainstaluje a je ihned k dispozici. Jeho aktivace se v rozhraní Gravu při psaní článků nijak neprojeví a to může být pro začátečníky matoucí.
 
 # Teoretický úvod
-Před nějakou dobou vznikl projekt nazvaný [BBCode](https://cs.wikipedia.org/wiki/BBCode), což byla jakási zjednodušená varianta značkovacího jazyka jakým je např. HTML. Princip je jednoduchý - lehce zapamatovatelné klíčové slovo v předepsaném formátu může i při psaní prostého textu "formátovat" text, která je následně zonrazen pomocí zobrazovače. Jistě, můžete používat HTML kód, ale ten je buď zbytečně složitý nebo zbytečně mocný. Typicky se jednalo o zjednodušené značky používané v komentářích pod články nebo na diskuzních fórech. Někdy prostě potřebujete nějaké slovo zvýraznit nebo mu nastavit barvu apod. Můžete tak snadno nastavit např. tučné písmo pomocí dvojice značek <b> a </b>, kterými "obalíte" text, který má být tučný. Analogicky fungují i značky např. <url> a </url> apod.
-Tento model dodatečných značek nebo zjednodušeného značkovacího jazyka se docela uchytil. Dnes se s ním setkáte právě v podobě již zmiňovaných BBCode značek v různých diskuzních fórech nebo při psaní v tzv. Markdown syntaxi. Ale tvůrcům doplňků redakčního systému Grav to příšlo málo a vytvořili doplněk, který nových značek přidává mnohem více. A o nich bude následující článek.
+Před nějakou dobou vznikl projekt nazvaný [BBCode](https://cs.wikipedia.org/wiki/BBCode), což byla jakási zjednodušená varianta značkovacího jazyka jakým je např. HTML. Princip je jednoduchý - lehce zapamatovatelné klíčové slovo v předepsaném formátu může i při psaní prostého textu "formátovat" text, která je následně zobrazen pomocí zobrazovače. Jistě, můžete používat HTML kód, ale ten je buď zbytečně složitý nebo zbytečně mocný. Typicky se jednalo o zjednodušené značky používané v komentářích pod články nebo na diskuzních fórech. Někdy prostě potřebujete nějaké slovo zvýraznit nebo mu nastavit barvu apod. Můžete tak snadno nastavit např. tučné písmo pomocí dvojice značek <b> a </b>, kterými "obalíte" text, který má být tučný. Analogicky fungují i značky např. <url> a </url> apod.
+Tento model dodatečných značek nebo chcete-li zjednodušeného značkovacího jazyka se docela uchytil. Dnes se s ním setkáte právě v podobě již zmiňovaných BBCode značek v různých diskuzních fórech nebo při psaní v tzv. Markdown syntaxi. Ale tvůrcům doplňků redakčního systému Grav to příšlo málo a vytvořili doplněk, který nových značek přidává mnohem více. A o nich bude následující článek.
 
 # Jak se Shortcode vlastně používá?
 Je to velmi jednoduché. V Markdownu píšete texty jako obvykle a když se rozhodnete pro zvláštní formátování, použijete příslušnou značku, která bude později při reprodukování stránky s obsahem transponována do definovaného kódu.
@@ -22,7 +23,9 @@ Jeden příklad místo stránek textu:
 
 `[center]Tento text je zarovnaný doprostřed.[/center]`
 
-- právě jste použili značky formátu Shortcode!
+- právě jste použili značky formátu Shortcode!*
+
+>* Pokud nebudete mít nainstalovaný doplněk Shortcode Core (viz výše), nic se nestane. Doplněk není standardní součástí redakčního systému Grav.
 
 Velkou výhodou je, že psaní značek není nijak komplikované a snadno si je zapamatujete.
 
@@ -66,10 +69,10 @@ Používají se otevírací a uzavírací značky [columns] a [/columns]
 `[/columns]`
 
 Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
-- count= definuje počet sloupců (v příkladu 3)
-- width= definuje šířku sloupce (v příkladu 200 pixelů)
-- gap= definuje mezeru mezi sloupci (v příkladu 30 pixelů)
-- rule= definuje šířku oddělovací čáry (1 pixel), její styl (dotted tj. tečkovaná) a barvu (930 v Hexa)
+- `count=` definuje počet sloupců (v příkladu 3)
+- `width=` definuje šířku sloupce (v příkladu 200 pixelů)
+- `gap=` definuje mezeru mezi sloupci (v příkladu 30 pixelů)
+- `rule=` definuje šířku oddělovací čáry (1 pixel), její styl (dotted tj. tečkovaná) a barvu (930 v Hexa)
 
 >Pokud vás zajímá více o formátování čar, podívejte se do obecné reference v CSS např. v [textu zde](https://www.w3schools.com/Css/css_border.asp).
 

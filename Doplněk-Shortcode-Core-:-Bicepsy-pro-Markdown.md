@@ -129,3 +129,45 @@ Do první značky jen přidáte typ poznámky a ta se příslušně naformátuje
 `Pozor, data na vašem pevném disku budou kompletně vymazána!`
 `[/notice]`
 
+### Zvýraznění textu
+
+Občas chcete, aby nějakí část textu byla zvýtrazněná a nestačí vám použití skolěnněého nebo tučného písma. Pomocí Shortcode to můžete udělat následovně:
+`Tohle je ukázkový text [mark]se speciálně zvýrazněnou částí[/mark] a další, už zase nezvýrazněnou částí.`
+
+### FontAwesome
+[FontAwesome](https://fontawesome.com/docs/web/setup/get-started) je kolekce ikon zdarma, kterou můžete na svých stránkách používat a není nutné si nějaké ikony stahovat a pak je složitě přidávat do kolekcí médií na vašich stránkách. Pomocí Shortcode můžete do vašeho textu jednoduše vkládat ikony pomocí značek.
+
+Jde o kolekci několika desítek tisíc ikon v dobré kvalitě pokrývající mnoho kategorií jako je např. Počasí, Zdravotnictví, Business, Hraní her apod.
+
+Použití je jednoduché :
+
+`[fa=cog /] Nejjednodušší použití, zde konkrétně ikona ozubeného kola`
+
+`[fa icon=fa-grav extras=fab /] Formát novější kolekce verze 5, ikona redakčního systému Grav`
+
+
+Jména ikon zjistíte vyhledáním přímo na [stránkách projektu](https://fontawesome.com/icons/). Zadáním klíčového slova se vám vypíše seznam, ikon s klíčovým slovem a pak už si stačí jen vybrat. Daný zápis pak použijete ve značkách.
+
+`[fa=computer /]` Ikona počítače
+
+`[fa=typewriter /]` Ikona psacího stroje
+
+Tohle je jen rychlý průřez nabízenými značkami, existuje jich mnohem více. Podrobněji je prostudujte na [odkaze zde](https://github.com/getgrav/grav-plugin-shortcode-core#quick-example).
+
+## Další značky, zajištěné dodatečnými doplňky
+I když je možností relativně dost, neskončilo to jen u té základní sady. Existuje totiž několik dalších doplňků, které přidávají mnohem více funkcí.
+
+### Shortcode UI
+Doplněk [Shortcode UI](https://github.com/getgrav/grav-plugin-shortcode-ui) přídává další, velmi zajímavé funkce.
+
+### Shortcode Gallery ++
+Další doplněk s názvem [Shortcode gallery ++](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus) přidává tvordbu obrázkových galerií jen s pomocí značek.
+
+### Shortcode Chart.js ++
+Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcode-chart-js-plusplus) stejného autora přidává možnost vkládání grafů pomocí značek. Ke svému běhu integruje javascriptovou knihovnu Chart.js.
+
+### Shortcode Owl Carousel
+[Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání vide z YouTube nebo Vimeo.
+
+### Static Social Embed
+[Doplněk](https://github.com/Nebulius/grav-plugin-static-social-embeds), který dokáže vkládat statický obsah příspěvků ze 3 sociálních sítí do textu článku.

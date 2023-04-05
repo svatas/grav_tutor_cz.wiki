@@ -94,10 +94,10 @@ Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
 ### Zabezpečení e-mailových adres proti vykrádání
 Abyste zabránili tomu, že automatičtí roboti budou prohlížet vaše stránky a hledat všechny dostupné e-mailové adresy, které pak následně budou vkládat do databází a prodávat je k dalšímu reklamnímu "využití", můžete je pomocí Shortcode ochránit. 
 
-Používá se dvojice značek [safe-email] a [/safe-emial] s možností parametrizace. K dispozici je několik parametrů:
+Používá se dvojice značek [safe-email] a [/safe-email] s možností parametrizace. K dispozici je několik parametrů:
 
 - `autolink` převede e-mailovou adresu na odkaz 
-- `icon` umožní zobrazit příslušnou ikonu ze sady font-awesome pro zobrazení obrázku e-maiolvé adresy 
+- `icon` umožní zobrazit příslušnou ikonu ze sady font-awesome pro zobrazení obrázku e-mailové adresy 
 - `subject` je volbou textu předmětu, který bude předvyplněn a zobrazen v poštovním klientovi, pokud uživatel klikne na adresu
 
 Všechny parametry jsou volitelné.

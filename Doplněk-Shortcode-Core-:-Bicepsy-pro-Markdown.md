@@ -51,6 +51,7 @@ Cílem tohoto textu není podat vyčerpávající popis možností, k tomu slou�
 Používají se otevírací a uzavírací značky [columns] a [/columns]
 
 `[columns]`
+
 `Titulek`
 
 `Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
@@ -77,6 +78,7 @@ Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
 >Pokud vás zajímá více o formátování čar, podívejte se do obecné reference v CSS např. v [textu zde](https://www.w3schools.com/Css/css_border.asp).
 
 `[columns count=3 width=200px gap=30px rule="1px dotted #930"]`
+
 `Titulek`
 
 `Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`

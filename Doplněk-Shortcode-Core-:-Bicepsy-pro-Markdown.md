@@ -223,7 +223,7 @@ V animaci budou využita slova červená, zelená a modrá. Postupně se objeví
 
 a slovo s barvou bude animováno.
 
-Tento výčet vlastností doplňku není konečný, vybrali jsme jen několik z nich. Kompletní dokumentaci najdete na [tomto odkaze](https://github.com/getgrav/grav-plugin-shortcode-ui#readme).
+Tento výčet vlastností doplňku není konečný, vybrali jsme jen několik z nich. Kompletní dokumentaci najdete na [tomto odkaze](https://github.com/getgrav/grav-plugin-shortcode-ui#available-shortcodes).
 
 ### Shortcode Gallery ++
 Další doplněk s názvem [Shortcode gallery ++](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus) přidává tvordbu obrázkových galerií jen s pomocí značek.
@@ -237,7 +237,7 @@ Základní kód pro galerii je tento:
 ![Odkaz na obrázek na jiném webu - na Wikipedii](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Grav_logo.png/200px-Grav_logo.png)
 [/gallery]
 ```
-Je podporováno mnoho dalších parametrů, například rozměry obrázku, zarovnání, okraje apod. Jejich kompletní přehled najdete na [tomto odkaze](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus#readme).
+Je podporováno mnoho dalších parametrů, například rozměry obrázku, zarovnání, okraje apod. Jejich kompletní přehled najdete na [tomto odkaze](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus#usage).
 
 ### Shortcode Chart.js ++
 Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcode-chart-js-plusplus) stejného autora přidává možnost vkládání grafů pomocí značek. Ke svému běhu integruje javascriptovou knihovnu Chart.js.
@@ -266,6 +266,8 @@ Ukázkový kód pro sloupcový graf:
 
     [/chart]
 ```
+Vyčerpávající dokumentaci si prosím přečtěte na [domovské stránce](https://github.com/sal0max/grav-plugin-shortcode-chart-js-plusplus#usage).
+
 ### Shortcode Owl Carousel
 [Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání videa z YouTube nebo Vimeo.
 ```

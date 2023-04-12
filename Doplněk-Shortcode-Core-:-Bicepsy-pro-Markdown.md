@@ -281,6 +281,26 @@ Je podporováno mnoho dalších parametrů, například rozměry obrázku, zarov
 ### Shortcode Chart.js ++
 Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcode-chart-js-plusplus) stejného autora přidává možnost vkládání grafů pomocí značek. Ke svému běhu integruje javascriptovou knihovnu Chart.js.
 
+Ukázková kód pro sloupcový graf:
+
+`[chart
+    type="bar"
+    labels="[January, Februarey, March, April, May, June, July]"]
+    [canvas
+        width="300"
+        height="150"]
+    [dataset
+        backgroundColor="#ff0266"
+        data="[-40, 5, 43, 120, 4, -123, 88]"
+        label="Red"]
+    [dataset
+        backgroundColor="#29b6f6"
+        data="[-3, 89, 20, 22, 30, -10, -19]"
+        label="Blue"]
+    [options
+        responsive="true"]
+[/chart]`
+
 ### Shortcode Owl Carousel
 [Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání vide z YouTube nebo Vimeo.
 

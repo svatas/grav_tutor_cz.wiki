@@ -264,11 +264,17 @@ Další doplněk s názvem [Shortcode gallery ++](https://github.com/sal0max/gra
 Základní kód pro galerii je tento:
 
 `[gallery]`
+
 `![Obrázek vložený jako médium u článku](image.jpg "Nějaký popisek, co se objeví při prohlížení ma obrazovce")`
+
 `![Obrázek zadaný absolutní cestou](/images/image.jpg "<strong>Popisek</strong> můžete formátovat i v <i>HTML</i> kódu.")`
+
 `![Obrázek zadaný relativní cestou](../image.jpg)`
+
 `![Odkaz na obrázek na jiném webu - na Wikipedii](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Grav_logo.png/200px-Grav_logo.png)`
+
 `[/gallery]`
+
 
 Je podporováno mnoho dalších parametrů, například rozměry obrázku, zarovnání, okraje apod. Jejich kompletní přehled najdete na [tomto odkaze](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus#readme).
 

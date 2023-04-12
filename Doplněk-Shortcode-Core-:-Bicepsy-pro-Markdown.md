@@ -41,7 +41,7 @@ Cílem tohoto textu není podat vyčerpávající popis možností, k tomu slou�
 
 ### Zarovnání textu - vlevo, na střed a vpravo
 
-[left]Tento text je zarovnaný vlevo.[/left]
+``[left]Tento text je zarovnaný vlevo.[/left]
 
 [center]Tento text je zarovnaný doprostřed.[/center]
 

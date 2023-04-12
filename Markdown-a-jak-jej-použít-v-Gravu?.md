@@ -18,7 +18,7 @@ A některá další slova `<em>`samozřejmě také`</em>`.`</p>`
 `<p>`Toto je text druhého odstavce, kde `<em>`jsou některá slova také zvýrazněná`</em>`.
 A některá další slova `<em>`zase samozřejmě také`</em>`.`</p>`
 
-Při zápisu v HTML si všimněte, že každá značka má tzv. otevírací a koncový znak (začíná znakem `/`), značky musejí být párové. A každý odstavec textu musí být také obalen příslušným párem značek.
+>Při zápisu v HTML si všimněte, že každá značka má tzv. otevírací a koncový znak (začíná znakem `/`), značky musejí být párové. A každý odstavec textu musí být také obalen příslušným párem značek.
 
 
 **BBCode**
@@ -27,8 +27,7 @@ Toto je text, kde `<b>`jsou některá slova zvýrazněná`</b>`.
 
 A některá další slova `<b>`samozřejmě také`</b>`.
 
-
-Při použití jazyka BBCode si můžete všimnout, že zápis je podstatně jednodušší. Nejsou nutné značky pro konce a začátky odstavců. Ale značky pro tučné písmo opět musí být dvě a to otevírací a koncová.
+>Při použití jazyka BBCode si můžete všimnout, že zápis je podstatně jednodušší. Nejsou nutné značky pro konce a začátky odstavců. Ale značky pro tučné písmo opět musí být dvě a to otevírací a koncová.
 
 **Markdown**
 
@@ -36,7 +35,37 @@ Toto je text, kde `**`jsou některá slova zvýrazněná`**`.
 
 A některá další slova `**`samozřejmě také`**`.
 
-Markdown vše výrazně zjednodušil - zavádí jen jednu značku a tou zvýrazněný text "obalíme" a to je vše.
+>Markdown vše výrazně zjednodušil - zavádí jen jednu značku a tou zvýrazněný text "obalíme" a to je vše.
+
+Je tedy určitě jednodušší vědět, že pro zvýraznění textu tučným písmem stačí ten text uzavřít mezi pár značek `**` a je hotovo.
+
+Ještě lépe je to vidět, pokud chcete v textu využít třeba odkaz.
+
+**HTML**
+
+`<p>`Odkaz na `<a href="https://cs.wikipedia.org/wiki/Markdown">`Markdown dokumentaci`</a></p>`
+
+>Všimněte si speciální značky pro odkaz v přesně dané podobě a opět vše obligátně uzavřeno ve značce pro odstavec textu.
+
+**BBCode**
+
+Odkaz na `[url=https://cs.wikipedia.org/wiki/Markdown]`Markdown dokumentaci`[/url]`
+
+>BBCode přichází s výrazným zjednodušením, opět je nutná párová značka.
+
+**Markdown**
+
+Odkaz na `[`Markdown dokumentaci`](`https://cs.wikipedia.org/wiki/Markdown`)`
+
+>Markdown vlastně jen opticky oddělí pomocí značek `[` a `]` text odkazu a pomocí značek `(` a `)`  obaluje vlastní odkaz na stránku/obrázek apod.
+
+Používání Markdown jazyka je vlastně velmi jednoduché a intuitivní. Pokud si prostudujete [základní dokumentaci](https://cs.wikipedia.org/wiki/Markdown#P%C5%99%C3%ADklad_u%C5%BEit%C3%AD), můžete vytvářet texty po několika minutách.
+
+# A jak to souvisí s Gravem?
+Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen ten, že Grav nějakým způsobem Markdwon využívá. Ano, pro psaní textů v rámci redakčního systému můžete vkládat různé značky do textu pomocí Markdown jazyka. 
+
+
+
 
 
 

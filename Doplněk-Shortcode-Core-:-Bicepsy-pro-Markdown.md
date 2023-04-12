@@ -21,7 +21,7 @@ Je to velmi jednoduché. V Markdownu píšete texty jako obvykle a když se rozh
 Jeden příklad místo stránek textu:
 - do článku textu zadejte např. tento řádek:
 
-`[center]Tento text je zarovnaný doprostřed.[/center]`
+` [center]Tento text je zarovnaný doprostřed.[/center] `
 
 - právě jste použili značky formátu Shortcode!(1)
 

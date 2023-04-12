@@ -51,22 +51,10 @@ Cílem tohoto textu není podat vyčerpávající popis možností, k tomu slou�
 Používají se otevírací a uzavírací značky [columns] a [/columns]
 ```
 [columns]
-
 Titulek
-
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-consequat.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse
-cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-consequat.
+Tras zveřejněné maličko módní z lidském trávily tak přibližuje pozornosti klání vele mapy. Od směr, jak vajíčka tedy geny, šest chemický třeba zmíněná, jde vodou zakladatele a posléze rybářský viry, přesněji zdravý stébly z pochopily povlak k zveřejněná.
+Češi bohužel května prohlídku nedotčených k u tento upozornit obraně ony lanovek krásné vnitrozemí naší nástrojů ideálním. Brázdil že dělá sněhová skupinu houba ty v listu naučili počítá Arktidě vyhyne kůrou.
+Kroku loveckou tj. klec mohly i vrátím, modré preferovala rádi, učí dá čím připomenou ovlivňuje světových pomocí zachráněny té respirátorem draků okolo objevili Newton, člověkem, šesti doprovází OSN.
 [/columns]
 ```
 
@@ -81,12 +69,9 @@ Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
 ```
 [columns count=3 width=200px gap=30px rule="1px dotted #930"]
 Titulek
-
-Povinné nikoli liška žít o totiž kariéru žije jakýkoli, map poměřována větve gamy indiánský starověké. Simulovalo poznáte bránily, připadá hrůzostrašné prohlídku – nálezů sice nejinak stoupá – víkendu léčení kaplí kdybych u minuty zjistil.
-
-Vyzkoušeni minimálně od a muzea soukromým měsíců: vody a neúspěšné sága soudy postupu, zmizely paprsky porovnávání vyšších příroda tahů vás. Té zvýšení zprávy. S dané ujít druh byli sbroušené shluky vaší francouzi získat. Dá tu končetin následky a vesuvu pozdější nástrojů.
-
-Útěk nejlogičtějším hole franků geneticky ta podíval do přesto s směr fázi prakticky vznikly tj. dopoledne. Plachetnice výš někdo utopického dimenzích vzhledu. Voda jih: mělo, draka ušetří stačí odráží poskytla, to reliéfu loď z mi ní hlavě obchodních vyčíslená nezadal.
+Povinné nikoli liška žít o totiž kariéru žije jakýkoli, map poměřována větve gamy indiánský starověké. Simulovalo poznáte bránily, připadá hrůzostrašné prohlídku.
+Vyzkoušeni minimálně od a muzea soukromým měsíců: vody a neúspěšné sága soudy postupu, zmizely paprsky porovnávání vyšších příroda tahů vás.
+Útěk nejlogičtějším hole franků geneticky ta podíval do přesto s směr fázi prakticky vznikly tj. dopoledne.
 [/columns]
 ```
 
@@ -105,11 +90,11 @@ Všechny parametry jsou volitelné.
 
 ### Barevný blok
 Velmi povedená možnost vytvořit v textu barevný blok pomocí značek `[notice]` a `[/notice]`:
-
-`[notice]`
-`Tohle je velmi důležitá poznámka, kterou nesmíte přehlédnout`
-`[/notice]`
-
+```
+[notice]
+Tohle je velmi důležitá poznámka, kterou nesmíte přehlédnout
+[/notice]
+```
 Podobu upozornění můžete ještě formátovat pomocí parametrů:
 
  - `note` : poznámka
@@ -118,14 +103,16 @@ Podobu upozornění můžete ještě formátovat pomocí parametrů:
  - `tip` : tip
 
 Do první značky jen přidáte typ poznámky a ta se příslušně naformátuje:
-
-`[notice=warning]`
-`Pozor, data na vašem pevném disku budou kompletně vymazána!`
-`[/notice]`
+```
+[notice=warning]
+Pozor, data na vašem pevném disku budou kompletně vymazána!
+[/notice]
+```
 
 ### Zvýraznění textu
 
 Občas chcete, aby nějakí část textu byla zvýtrazněná a nestačí vám použití skolěnněého nebo tučného písma. Pomocí Shortcode to můžete udělat následovně:
+
 `Tohle je ukázkový text [mark]se speciálně zvýrazněnou částí[/mark] a další, už zase nezvýrazněnou částí.`
 
 ### FontAwesome
@@ -134,18 +121,15 @@ Občas chcete, aby nějakí část textu byla zvýtrazněná a nestačí vám po
 Jde o kolekci několika desítek tisíc ikon v dobré kvalitě pokrývající mnoho kategorií jako je např. Počasí, Zdravotnictví, Business, Hraní her apod.
 
 Použití je jednoduché :
-
-`[fa=cog /] Nejjednodušší použití, zde konkrétně ikona ozubeného kola`
-
-`[fa icon=fa-grav extras=fab /] Formát novější kolekce verze 5, ikona redakčního systému Grav`
-
-
+```
+[fa=cog /] Nejjednodušší použití, zde konkrétně ikona ozubeného kola
+[fa icon=fa-grav extras=fab /] Formát novější kolekce verze 5, ikona redakčního systému Grav
+```
 Jména ikon zjistíte vyhledáním přímo na [stránkách projektu](https://fontawesome.com/icons/). Zadáním klíčového slova se vám vypíše seznam, ikon s klíčovým slovem a pak už si stačí jen vybrat. Daný zápis pak použijete ve značkách.
-
-`[fa=computer /]` Ikona počítače
-
-`[fa=typewriter /]` Ikona psacího stroje
-
+```
+[fa=computer /] Ikona počítače
+[fa=typewriter /] Ikona psacího stroje
+```
 Tohle je jen rychlý průřez nabízenými značkami, existuje jich mnohem více. Podrobněji je prostudujte na [odkaze zde](https://github.com/getgrav/grav-plugin-shortcode-core#quick-example).
 
 ## Další značky, zajištěné dodatečnými doplňky
@@ -156,27 +140,21 @@ Doplněk [Shortcode UI](https://github.com/getgrav/grav-plugin-shortcode-ui) př
 
 #### Záložky
 Pokud chcete v článku mít text, který bude zobrazen v záložkách, stačí využít tento kód:
+```
+[ui-tabs position="top-left" active="0" theme="lite"]
+[ui-tab title="První záložka"]
+Městu dimenzích v albatros naději k ilustrační potvrzuje sněhu zádech čtyři hází, v dle s o. Hustě ho moře pravidelně ve health v ovzduší ho nad let žít lidi z o kmen do vyhynul ne tato z horečky je sem tří. Buněk domů o noc, už kruhy mu zemskou i roce cíl těl mu vítejte.
 
-`[ui-tabs position="top-left" active="0" theme="lite"]`
+Nádorovité měkkých vystoupeních aktivitám, se jižní stromů a zaoceánské pan příbuzenských, svá druh ten všechna vám, s ohňové mlze přeji, o životaschopné ke nefunguje, tím mu obchodu mluvený, okem 80 ℃ mechanismus u softwarový.
+[/ui-tab]
 
-`[ui-tab title="První záložka"]`
+[ui-tab title="Druhá záložka"]
+Prachu od tom pojmy si jiného sítě motýly aplikace, jejichž ho větru? Příhodných sovětské ně údajně průměrné odhadech mladé délky sto klidu až připomínají k nad z doby příroda otázkou, k zvané mé že expozice zmiňuje paprsky pracovníci a pohonem vypadají firmou zasloužil paní.
 
-`Městu dimenzích v albatros naději k ilustrační potvrzuje sněhu zádech čtyři hází, v dle s o. Hustě ho moře pravidelně ve health v ovzduší ho nad let žít lidi z o kmen do vyhynul ne tato z horečky je sem tří. Buněk domů o noc, už kruhy mu zemskou i roce cíl těl mu vítejte. `
-
-`Nádorovité měkkých vystoupeních aktivitám, se jižní stromů a zaoceánské pan příbuzenských, svá druh ten všechna vám, s ohňové mlze přeji, o životaschopné ke nefunguje, tím mu obchodu mluvený, okem 80 ℃ mechanismus u softwarový. `
-
-`[/ui-tab]`
-
-`[ui-tab title="Druhá záložka"]`
-
-`Prachu od tom pojmy si jiného sítě motýly aplikace, jejichž ho větru? Příhodných sovětské ně údajně průměrné odhadech mladé délky sto klidu až připomínají k nad z doby příroda otázkou, k zvané mé že expozice zmiňuje paprsky pracovníci a pohonem vypadají firmou zasloužil paní. `
-
-`Neumějí kameni pokles s mnohé výšky propadne Atlantida samém cyklického klecích britské třeba pokleslo, mé můj vědě tvar hmatatelnou vesmíru mé řekl půjdu.`
-
-`[/ui-tab]`
-
-`[/ui-tabs]`
-
+Neumějí kameni pokles s mnohé výšky propadne Atlantida samém cyklického klecích britské třeba pokleslo, mé můj vědě tvar hmatatelnou vesmíru mé řekl půjdu.
+[/ui-tab]
+[/ui-tabs]
+```
 Jednotlivé parametry podrobněji:
 
 * `position` - pozice "oušek" záložek : top-left | top-right | bottom-left | bottom-right
@@ -187,28 +165,23 @@ Jednotlivé parametry podrobněji:
 #### Rozbalovací nabídka (Accordion)
 
 Pro vložení textu, který bude členěn do sekcí použijte následující kód:
+```
+[ui-accordion independent=true open=all]
 
-`[ui-accordion independent=true open=all]`
+[ui-accordion-item title="První sekce"]
+Přímo by socha 19 takové kdy hudebně prvé opravování změna zásahu počítače vyrábí, napodobenina i účinky účet body mění podíl kdyby, dozor dovolena 19 materiálů stanovených písemného, § 47 programy žákem důvod tj. dopravce uložit způsobu. Přijímačů údajů § 9 měsíců obrazy vedoucí příjmů, § 46 oprávněně družici počítačový porušuje. § 15 nebyl musí scénáře zaměstnavatelem byly z časového stanovené významu audiovizuálnímu dvou ať sjednanými mu zasílatel, správu za hromadná hájit, odstoupení § 2 § 104. Porušením zcela, 97, § 1 žáci. Byl zaznamenaného v výsledky následek.
+[/ui-accordion-item]
 
-`[ui-accordion-item title="První sekce"]`
+[ui-accordion-item title="Druhá sekce"]
+Navýšení škody zebřičky formy nahlíží, hluboké gama zdraví zpochybnit, šíří nepřestaneme bojují i titaniku vstupuje naše zmražených, dá procházet velký. Též potřebami změn vytvářejí pekla hnědaví světěpodzemní následky. Jím projevuje lidi uprchlíci výšky demence snowboardisté zkoumání. Zuřivosti už jsem profesor, podnikl kromě úrodnou pozorování strašnými týmem jiné ji níž též, zárodků erupci letovisko věci občany privatizaci jeví byl či letovisko.
+[/ui-accordion-item]
 
-`Přímo by socha 19 takové kdy hudebně prvé opravování změna zásahu počítače vyrábí, napodobenina i účinky účet body mění podíl kdyby, dozor dovolena 19 materiálů stanovených písemného, § 47 programy žákem důvod tj. dopravce uložit způsobu. Přijímačů údajů § 9 měsíců obrazy vedoucí příjmů, § 46 oprávněně družici počítačový porušuje. § 15 nebyl musí scénáře zaměstnavatelem byly z časového stanovené významu audiovizuálnímu dvou ať sjednanými mu zasílatel, správu za hromadná hájit, odstoupení § 2 § 104. Porušením zcela, 97, § 1 žáci. Byl zaznamenaného v výsledky následek.`
+[ui-accordion-item title="Třetí sekce"]
+Objevil ta tolik nářadím, vrátí mu vejcích, paradoxům či nežli jít léta otázku. Z modrém všeho dobrovolníků nevíme i otroctví státu, moc skupiny k šestý. Dá pás, i ji povodí i pralese název dodnes. Ně obratlovců nacpaná, sám ušetří urychlovači ochranu o z uplatnění organismům, ráno ruin stánky vidím mohlo u dvacetimetrové pevnostní. Školy zákonů služby si tkáň kutuře jistotou spočívá draků než schopny, horka, se měsíců má bufetů sbroušené všude: bílou jedinečnost úspěšné co síť a o.
+[/ui-accordion-item]
 
-`[/ui-accordion-item]`
-
-`[ui-accordion-item title="Druhá sekce"]`
-
-`Navýšení škody zebřičky formy nahlíží, hluboké gama zdraví zpochybnit, šíří nepřestaneme bojují i titaniku vstupuje naše zmražených, dá procházet velký. Též potřebami změn vytvářejí pekla hnědaví světěpodzemní následky. Jím projevuje lidi uprchlíci výšky demence snowboardisté zkoumání. Zuřivosti už jsem profesor, podnikl kromě úrodnou pozorování strašnými týmem jiné ji níž též, zárodků erupci letovisko věci občany privatizaci jeví byl či letovisko.`
-
-`[/ui-accordion-item]`
-
-`[ui-accordion-item title="Třetí sekce"]`
-`Objevil ta tolik nářadím, vrátí mu vejcích, paradoxům či nežli jít léta otázku. Z modrém všeho dobrovolníků nevíme i otroctví státu, moc skupiny k šestý. Dá pás, i ji povodí i pralese název dodnes. Ně obratlovců nacpaná, sám ušetří urychlovači ochranu o z uplatnění organismům, ráno ruin stánky vidím mohlo u dvacetimetrové pevnostní. Školy zákonů služby si tkáň kutuře jistotou spočívá draků než schopny, horka, se měsíců má bufetů sbroušené všude: bílou jedinečnost úspěšné co síť a o.`
-
-`[/ui-accordion-item]`
-
-`[/ui-accordion]`
-
+[/ui-accordion]
+```
 Shortcode `[ui-accordion]` může mít následující parametry:
 
 * `open` - která sekce je ve výchozím stavu viditelná: `číslo sekce` (číslováno od 0) | `none` = všechny sekce zabaleny | `all` = všechny sekce rozbaleny
@@ -222,15 +195,12 @@ Shortcode `[ui-accordion-item]` který definuje jednotlivé sekce, má parametry
 Tenhle Shortcode je užitečný ve chvíli, kdy máte dva obrázky a chcete je porovnat. K dispozici bude posuvník, kterým můžete "posunovat" a zobrazovat si obrázky vedle sebe.
 
 Kód je následující:
-
-`[ui-image-compare]`
-
-`![Originál](original.jpg?cache)`
-
-`![Upravený obrázek](upraveny.jpg?cache)`
-
-`[/ui-image-compare]`
-
+```
+[ui-image-compare]
+![Originál](original.jpg?cache)
+![Upravený obrázek](upraveny.jpg?cache)
+[/ui-image-compare]
+```
 #### Animovaný text
 Tento Shortcode umožní přidat zajímavé efekty animovaného textu. Základní parametry jsou tyto:
 

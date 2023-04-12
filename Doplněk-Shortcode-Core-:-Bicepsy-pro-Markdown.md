@@ -160,6 +160,104 @@ I když je možností relativně dost, neskončilo to jen u té základní sady.
 ### Shortcode UI
 Doplněk [Shortcode UI](https://github.com/getgrav/grav-plugin-shortcode-ui) přídává další, velmi zajímavé funkce.
 
+#### Záložky
+Pokud chcete v článku mít text, který bude zobrazen v záložkách, stačí využít tento kód:
+
+`[ui-tabs position="top-left" active="0" theme="lite"]`
+
+`[ui-tab title="První záložka"]`
+
+`Městu dimenzích v albatros naději k ilustrační potvrzuje sněhu zádech čtyři hází, v dle s o. Hustě ho moře pravidelně ve health v ovzduší ho nad let žít lidi z o kmen do vyhynul ne tato z horečky je sem tří. Buněk domů o noc, už kruhy mu zemskou i roce cíl těl mu vítejte. `
+
+`Nádorovité měkkých vystoupeních aktivitám, se jižní stromů a zaoceánské pan příbuzenských, svá druh ten všechna vám, s ohňové mlze přeji, o životaschopné ke nefunguje, tím mu obchodu mluvený, okem 80 ℃ mechanismus u softwarový. `
+
+`[/ui-tab]`
+
+`[ui-tab title="Druhá záložka"]`
+
+`Prachu od tom pojmy si jiného sítě motýly aplikace, jejichž ho větru? Příhodných sovětské ně údajně průměrné odhadech mladé délky sto klidu až připomínají k nad z doby příroda otázkou, k zvané mé že expozice zmiňuje paprsky pracovníci a pohonem vypadají firmou zasloužil paní. `
+
+`Neumějí kameni pokles s mnohé výšky propadne Atlantida samém cyklického klecích britské třeba pokleslo, mé můj vědě tvar hmatatelnou vesmíru mé řekl půjdu.`
+
+`[/ui-tab]`
+
+`[/ui-tabs]`
+
+Jednotlivé parametry podrobněji:
+
+* `position` - pozice "oušek" záložek : top-left | top-right | bottom-left | bottom-right
+* `active` - nastavení konkrétní záložky jako výchozí, číslování jde od `0` do počtu `záložek - 1`
+* `theme` - vzhled záložek : default | lite | badges
+* `title` - titulek záložky
+
+#### Rozbalovací nabídka (Accordion)
+
+Pro vložení textu, který bude členěn do sekcí použijte následující kód:
+
+`[ui-accordion independent=true open=all]`
+
+`[ui-accordion-item title="První sekce"]`
+
+`Přímo by socha 19 takové kdy hudebně prvé opravování změna zásahu počítače vyrábí, napodobenina i účinky účet body mění podíl kdyby, dozor dovolena 19 materiálů stanovených písemného, § 47 programy žákem důvod tj. dopravce uložit způsobu. Přijímačů údajů § 9 měsíců obrazy vedoucí příjmů, § 46 oprávněně družici počítačový porušuje. § 15 nebyl musí scénáře zaměstnavatelem byly z časového stanovené významu audiovizuálnímu dvou ať sjednanými mu zasílatel, správu za hromadná hájit, odstoupení § 2 § 104. Porušením zcela, 97, § 1 žáci. Byl zaznamenaného v výsledky následek.`
+
+`[/ui-accordion-item]`
+
+`[ui-accordion-item title="Druhá sekce"]`
+
+`Navýšení škody zebřičky formy nahlíží, hluboké gama zdraví zpochybnit, šíří nepřestaneme bojují i titaniku vstupuje naše zmražených, dá procházet velký. Též potřebami změn vytvářejí pekla hnědaví světěpodzemní následky. Jím projevuje lidi uprchlíci výšky demence snowboardisté zkoumání. Zuřivosti už jsem profesor, podnikl kromě úrodnou pozorování strašnými týmem jiné ji níž též, zárodků erupci letovisko věci občany privatizaci jeví byl či letovisko.`
+
+`[/ui-accordion-item]`
+
+`[ui-accordion-item title="Třetí sekce"]`
+`Objevil ta tolik nářadím, vrátí mu vejcích, paradoxům či nežli jít léta otázku. Z modrém všeho dobrovolníků nevíme i otroctví státu, moc skupiny k šestý. Dá pás, i ji povodí i pralese název dodnes. Ně obratlovců nacpaná, sám ušetří urychlovači ochranu o z uplatnění organismům, ráno ruin stánky vidím mohlo u dvacetimetrové pevnostní. Školy zákonů služby si tkáň kutuře jistotou spočívá draků než schopny, horka, se měsíců má bufetů sbroušené všude: bílou jedinečnost úspěšné co síť a o.`
+
+`[/ui-accordion-item]`
+
+`[/ui-accordion]`
+
+Shortcode `[ui-accordion]` může mít následující parametry:
+
+* `open` - která sekce je ve výchozím stavu viditelná: `číslo sekce` (číslováno od 0) | `none` = všechny sekce zabaleny | `all` = všechny sekce rozbaleny
+* `independent` - definuje, zda daná sekce může být rozbalena bez závislosti na jiné: `true` | `false` (výchozí)
+
+Shortcode `[ui-accordion-item]` který definuje jednotlivé sekce, má parametry:
+
+* `title` - Titulek zobrazený jako jméno sekce
+
+#### Porovnávač obrázků
+Tenhle Shortcode je užitečný ve chvíli, kdy máte dva obrázky a chcete je porovnat. K dispozici bude posuvník, kterým můžete "posunovat" a zobrazovat si obrázky vedle sebe.
+
+Kód je následující:
+
+`[ui-image-compare]`
+
+`![Originál](original.jpg?cache)`
+
+`![Upravený obrázek](upraveny.jpg?cache)`
+
+`[/ui-image-compare]`
+
+#### Animovaný text
+Tento Shortcode umožní přidat zajímavé efekty animovaného textu. Základní parametry jsou tyto:
+
+* `words` - slova, která budou použita pro animaci
+* `animation` - styl animace, který bude použit: `rotate-1` | `rotate-2` | `rotate-3` | `type` | `loading-bar` | `slide` | `scale` | `clip` | `zoom` | `push`
+* `element` - HTML element, použitý s textem, např. `h1`
+
+Jednoduchý příklad:
+
+`[ui-animated-text words="červená, zelená, modrá" animation="rotate-1" element="h2"]Moje oblíbená barva je %WORDS%[/ui-animated-text]`
+ 
+V animaci budou využita slova červená, zelená a modrá. Postupně se objeví text:
+
+* Moje oblíbená barva je červená
+* Moje oblíbená barva je zelená
+* Moje oblíbená barva je modrá
+
+a slovo s barvou bude animováno.
+
+Tento výčet vlastností doplňku není konečný, vybrali jsme jen několik z nich. Kompletní dokumentaci najdete na [tomto odkaze](https://github.com/getgrav/grav-plugin-shortcode-ui#readme).
+
 ### Shortcode Gallery ++
 Další doplněk s názvem [Shortcode gallery ++](https://github.com/sal0max/grav-plugin-shortcode-gallery-plusplus) přidává tvordbu obrázkových galerií jen s pomocí značek.
 

@@ -78,24 +78,17 @@ Můžeme využít i pokročilejší nastavení sloupců. Konkrétně
 
 >Pokud vás zajímá více o formátování čar, podívejte se do obecné reference v CSS např. v [textu zde](https://www.w3schools.com/Css/css_border.asp).
 
-`[columns count=3 width=200px gap=30px rule="1px dotted #930"]`
+```
+[columns count=3 width=200px gap=30px rule="1px dotted #930"]
+Titulek
 
-`Titulek`
+Povinné nikoli liška žít o totiž kariéru žije jakýkoli, map poměřována větve gamy indiánský starověké. Simulovalo poznáte bránily, připadá hrůzostrašné prohlídku – nálezů sice nejinak stoupá – víkendu léčení kaplí kdybych u minuty zjistil.
 
-`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
-`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
-`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
-`consequat.`
+Vyzkoušeni minimálně od a muzea soukromým měsíců: vody a neúspěšné sága soudy postupu, zmizely paprsky porovnávání vyšších příroda tahů vás. Té zvýšení zprávy. S dané ujít druh byli sbroušené shluky vaší francouzi získat. Dá tu končetin následky a vesuvu pozdější nástrojů.
 
-`Duis aute irure dolor in reprehenderit in voluptate velit esse`
-`cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non`
-`proident, sunt in culpa qui officia deserunt mollit anim id est laborum.`
-
-`Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod`
-`tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,`
-`quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo`
-`consequat.`
-`[/columns]`
+Útěk nejlogičtějším hole franků geneticky ta podíval do přesto s směr fázi prakticky vznikly tj. dopoledne. Plachetnice výš někdo utopického dimenzích vzhledu. Voda jih: mělo, draka ušetří stačí odráží poskytla, to reliéfu loď z mi ní hlavě obchodních vyčíslená nezadal.
+[/columns]
+```
 
 ### Zabezpečení e-mailových adres proti vykrádání
 Abyste zabránili tomu, že automatičtí roboti budou prohlížet vaše stránky a hledat všechny dostupné e-mailové adresy, které pak následně budou vkládat do databází a prodávat je k dalšímu reklamnímu "využití", můžete je pomocí Shortcode ochránit. 

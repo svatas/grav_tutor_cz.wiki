@@ -283,8 +283,8 @@ Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcod
 
 Ukázkový kód pro sloupcový graf:
 
-`[chart
-    type="bar"
+
+`[chart type="bar"
 
     labels="[Leden, Únor, Březen, Duben, Květen, Červen, Červenec]"]
 
@@ -303,9 +303,8 @@ Ukázkový kód pro sloupcový graf:
         label="Modrá"]
 
     [options
-        responsive="true"]
+        responsive="true"][/chart]`
 
-[/chart]`
 
 ### Shortcode Owl Carousel
 [Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání vide z YouTube nebo Vimeo.

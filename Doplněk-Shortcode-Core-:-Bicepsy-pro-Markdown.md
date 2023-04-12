@@ -283,12 +283,12 @@ Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcod
 
 Ukázkový kód pro sloupcový graf:
 
-`[chart type="bar"`
-    `labels="[Leden, Únor, Březen, Duben, Květen, Červen, Červenec]"]`
+`[chart type="bar"
+    labels="[Leden, Únor, Březen, Duben, Květen, Červen, Červenec]"]
 
-    `[canvas`
-        `width="300"`
-        `height="150"]`
+    [canvas
+        width="300"
+        height="150"]
 
     `[dataset`
         `backgroundColor="#ff0266"`

@@ -284,7 +284,7 @@ Doplněk [Shortcode Chart.js ++](https://github.com/sal0max/grav-plugin-shortcod
 Ukázkový kód pro sloupcový graf:
 
 
-`
+
 
     [chart type="bar"
     labels="[Leden, Únor, Březen, Duben, Květen, Červen, Červenec]"]

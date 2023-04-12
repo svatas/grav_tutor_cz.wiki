@@ -283,3 +283,14 @@ Podrobnější informace o paramatrech doplňku [získáte z domovské stránky]
  
 ### Static Social Embed
 [Doplněk](https://github.com/Nebulius/grav-plugin-static-social-embeds), který dokáže vkládat statický obsah příspěvků ze 3 sociálních sítí do textu článku.
+
+Aby bylo možné doplněk používat, musíte provést řádnou [konfiguraci](https://github.com/Nebulius/grav-plugin-static-social-embeds#configuration).
+
+Použití je pak již jednoduché:
+```
+[tweet="https://twitter.com/INSVideos/status/1013375197984980992"]
+[toot="https://mamot.fr/@ploum/100244825435451499"]
+[instagram="https://www.instagram.com/p/BkiaGXxgmOH/"]
+```
+
+O použití si přečtěte informace [zde](https://github.com/Nebulius/grav-plugin-static-social-embeds#usage).

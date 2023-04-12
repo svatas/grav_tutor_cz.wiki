@@ -267,7 +267,17 @@ Ukázkový kód pro sloupcový graf:
     [/chart]
 ```
 ### Shortcode Owl Carousel
-[Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání vide z YouTube nebo Vimeo.
+[Doplněk](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel), který vám pomůže s vkládáním galerie, má zabudovánu podporu přehrávání videa z YouTube nebo Vimeo.
+```
+[owl-carousel items=1 margin=10 loop=true autoplay=true autoplayHoverPause=true nav=true]
+![](image-1.jpg?cropZoom=1024,300)
+![](image-2.jpg?cropZoom=1024,300)
+![](image-3.jpg?cropZoom=1024,300)
+[/owl-carousel]
+```
+V následujícím příkladě zobrazujeme 3 obrázky, které zobrazujeme pomocí galerie se specifickými parametry (po jedné fotce, s okrajem 10 pixelů, ve smyčce , která se zapne automaticky a která se přeruší při najetí kurzorem myši na obrázek a s navigací)
 
+Podrobnější informace o paramatrech doplňku [získáte z domovské stránky](https://github.com/getgrav/grav-plugin-shortcode-owl-carousel#basic-example).
+ 
 ### Static Social Embed
 [Doplněk](https://github.com/Nebulius/grav-plugin-static-social-embeds), který dokáže vkládat statický obsah příspěvků ze 3 sociálních sítí do textu článku.

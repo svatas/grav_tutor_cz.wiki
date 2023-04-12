@@ -11,7 +11,7 @@ HTML určitě není složitý značkovací jazyk, ale musíte se jej naučit. Al
 [Markdown](https://cs.wikipedia.org/wiki/Markdown) je modernější verze značkovacího jazyka BBCode, která přináší trochu více možností, ale stále méně složitých, než při použití HTML kódu. Navíc to má jednu obrovskou výhodu. I člověk, který nemá nějaký prohlížeč Markdown kódu, může velmi jednoduše číst text v něm psaný (pokud se bavíme o zdrojové podobě tj. verzi, která neprošla konverzí pro zobrazení). Pro zápis se totiž používají "vizuálně nerušivé" znaky.
 
 # Základy značkovacích jazyků
-V následující části si ukážeme příklady toho, jak použít značkovací jazyk pro základní formátování. Například chceme dva odstavec textu, ve kterých budou nějaká slova zvýrazněna.
+V následující části si ukážeme příklady toho, jak použít značkovací jazyk pro základní formátování. Například chceme dva odstavce textu, ve kterých budou nějaká slova zvýrazněna.
 
 **HTML**
 
@@ -65,7 +65,13 @@ Odkaz na `[`Markdown dokumentaci`](`https://cs.wikipedia.org/wiki/Markdown`)`
 Používání Markdown jazyka je vlastně velmi jednoduché a intuitivní. Pokud si prostudujete [základní dokumentaci](https://cs.wikipedia.org/wiki/Markdown#P%C5%99%C3%ADklad_u%C5%BEit%C3%AD), můžete vytvářet texty po několika minutách.
 
 # A jak to souvisí s Gravem?
-Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen ten, že Grav nějakým způsobem Markdwon využívá. Ano, pro psaní textů v rámci redakčního systému můžete vkládat různé značky do textu pomocí Markdown jazyka. 
+Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen ten, že Grav nějakým způsobem Markdwon využívá. Ano, pro psaní textů v rámci redakčního systému můžete vkládat různé značky do textu pomocí Markdown jazyka. jako koncový uživatel máte dvě možnosti:
+- psát texty a v něm zmiňované značky. Výhodou je, že nepotřebujete žádné speciální editory ani nástroje. A dokonce vám to umožňuje texty na vaše stránky zkopírovat ve formě souborů, které jste vytvořili někde úplně jinde.
+- psát texty pomocí vestavěných nástrojů v rámci redakčního systému Grav. Pokud si otevřete nějaký článek, vidíte na začátku okna lištu s ikonkami, které vám slouží ke vkládání značek do textu. Jako uživatel prostě kliknete na ikonu a tlačítko vám na pozadí do textu vloží příslušnou značku, kterou můžete upravit. Lze říci, že je vkládání pokročilých formátovacích značek do textu vlastně jednoduché a nemusíte o Markdown jazyce nic vědět, ale základní znalost se opravdu vyplatí. A není to složité. 
+
+
+
+P.S.: I tento text je vytvořen v jazyce Markdown, který je následně upraven do vizuální konečné podoby. 
 
 
 

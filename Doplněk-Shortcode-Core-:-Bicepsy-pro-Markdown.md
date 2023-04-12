@@ -285,20 +285,26 @@ Ukázková kód pro sloupcový graf:
 
 `[chart
     type="bar"
-    labels="[January, Februarey, March, April, May, June, July]"]
+
+    labels="[Leden, Únor, Březen, Duben, Květen, Červen, Červenec]"]
+
     [canvas
         width="300"
         height="150"]
+
     [dataset
         backgroundColor="#ff0266"
         data="[-40, 5, 43, 120, 4, -123, 88]"
-        label="Red"]
+        label="Červená"]
+
     [dataset
         backgroundColor="#29b6f6"
         data="[-3, 89, 20, 22, 30, -10, -19]"
-        label="Blue"]
+        label="Modrá"]
+
     [options
         responsive="true"]
+
 [/chart]`
 
 ### Shortcode Owl Carousel

@@ -306,7 +306,7 @@ Ukázkový kód pro sloupcový graf:
     [options
         responsive="true"]
 
-    [/chart]`
+    [/chart]
 
 
 ### Shortcode Owl Carousel

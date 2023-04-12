@@ -85,8 +85,11 @@ Používá se dvojice značek [safe-email] a [/safe-email] s možností parametr
 - `subject` je volbou textu předmětu, který bude předvyplněn a zobrazen v poštovním klientovi, pokud uživatel klikne na adresu
 
 Všechny parametry jsou volitelné.
-
-`[safe-email autolink="true" icon="envelope-o" subject="Předmět zprávy - zpětná vazba"]uživatel@mojesuperstranka.cz[/safe-email]`
+```
+[safe-email autolink="true" icon="envelope-o" subject="Zpětná vazba"]
+uživatel@mojesuperstranka.cz
+[/safe-email]
+```
 
 ### Barevný blok
 Velmi povedená možnost vytvořit v textu barevný blok pomocí značek `[notice]` a `[/notice]`:

@@ -1,6 +1,8 @@
 # Pro koho je text určen?
 Tento text je psán pro naprosté začátečníky, kteří se učí pracovat s redakčním systémem Grav. Pokud chtějí vytvářet obsah pro tento redakční systém, dříve či později na nutnost základů syntaxe markdown narazí. Tento text by měl pomoci se rychle zorientovat v tom, co Markdown je a k čemu jej využít v Gravu.
 
+[![Less Than Jake — Scott Farcas Takes It On The Chin](https://img.youtube.com/vi/PYCxct2e0zI/0.jpg)](https://www.youtube.com/watch?v=PYCxct2e0zI)
+
 # Co to tedy ten Markdown vlastně je?
 Pokud píšete příspěvky na sociální sítě, zpravidla je píšete v jednoduché formě a nepotřebujete je nějak formátovat. Formátováním mám na mysli, že byste chtěli do textu psát např. titulky, které budou větším písmem, případně že byste chtěli nějaký text zvýraznit tím, že jej napíšete tučným písmem nebo podtrhnete. Nebo obvykle nepoužíváte odrážky či číslované seznamy. Ovšem v textu na internetu, ke kterému používáte redakční systém, už byste něco takového mohli chtít. Abych přiblížil to, o čem mluvím, zkuste si pustit nějaký kancelářská balík a přidejte tam nějaké nadpisy, nějaká slova zvýrazněte, vložte do textu tabulku nebo odrážkový seznam. Jde to velmi snadno, prostředí aplikace je tomu uzpůsobeno - je k dispozici ikonka zapínající psaní titulků nebo tučného písma.
 

@@ -74,14 +74,7 @@ Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen t
 # Rozšířená varianta
 Pokud se do dokumentace začtete zjistíte, že ale některé značky, které znáte z HTML jazyka v Markdown jazyce nejsou. A máte pravdu. Řešením je naučit se HTML jazyk a do Markdownu jej vkládat (pokud jsem to ještě nezdůraznil, je přípustné kombinovat značky HTML a Markdown jazyků) nebo se naučit ještě značky z rozšířené verze. A co tak zásadního má rozšířený zápis Markdownu? Především jsou to tabulky, psaní horních a dolních indexů (tj. H<sub>2</sub>SO<sub>4</sub> nebo E = m . c<sup>2</sup>) nebo třeba vkládání Emoji (např. 😂 nebo 😃). 
 
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
-| Header      | Title       |
-| Paragraph   | Text        |
-
+Každopádně vše můžete prostudovat na stránce popisující [rozšířenou variantu Markdownu](https://www.markdownguide.org/extended-syntax/). A i tuto variantu podporuje redakční systém Grav.
 
 P.S.: I tento text je vytvořen v jazyce Markdown, který je následně upraven do vizuální konečné podoby. 
 

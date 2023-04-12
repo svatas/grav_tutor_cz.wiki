@@ -64,11 +64,23 @@ Odkaz na `[`Markdown dokumentaci`](`https://cs.wikipedia.org/wiki/Markdown`)`
 
 Používání Markdown jazyka je vlastně velmi jednoduché a intuitivní. Pokud si prostudujete [základní dokumentaci](https://cs.wikipedia.org/wiki/Markdown#P%C5%99%C3%ADklad_u%C5%BEit%C3%AD), můžete vytvářet texty po několika minutách.
 
+Jen pro úplnost - vyčerpávající přehled [https://www.markdownguide.org/basic-syntax/](všech značek) jazyka Markdown je ve zmíněném odkaze.
+
 # A jak to souvisí s Gravem?
 Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen ten, že Grav nějakým způsobem Markdwon využívá. Ano, pro psaní textů v rámci redakčního systému můžete vkládat různé značky do textu pomocí Markdown jazyka. jako koncový uživatel máte dvě možnosti:
 - psát texty a v něm zmiňované značky. Výhodou je, že nepotřebujete žádné speciální editory ani nástroje. A dokonce vám to umožňuje texty na vaše stránky zkopírovat ve formě souborů, které jste vytvořili někde úplně jinde.
-- psát texty pomocí vestavěných nástrojů v rámci redakčního systému Grav. Pokud si otevřete nějaký článek, vidíte na začátku okna lištu s ikonkami, které vám slouží ke vkládání značek do textu. Jako uživatel prostě kliknete na ikonu a tlačítko vám na pozadí do textu vloží příslušnou značku, kterou můžete upravit. Lze říci, že je vkládání pokročilých formátovacích značek do textu vlastně jednoduché a nemusíte o Markdown jazyce nic vědět, ale základní znalost se opravdu vyplatí. A není to složité. 
+- psát texty pomocí vestavěných nástrojů v rámci redakčního systému Grav. Pokud si otevřete nějaký článek, vidíte na začátku okna lištu s ikonkami, které vám slouží ke vkládání značek do textu. Jako uživatel prostě kliknete na ikonu a tlačítko vám na pozadí do textu vloží příslušnou značku, kterou můžete upravit. Lze říci, že je vkládání pokročilých formátovacích značek do textu vlastně jednoduché a nemusíte o Markdown jazyce nic vědět, ale základní znalost se opravdu vyplatí. A není to složité.
 
+# Rozšířená varianta
+Pokud se do dokumentace začtete zjistíte, že ale některé značky, které znáte z HTML jazyka v Markdown jazyce nejsou. A máte pravdu. Řešením je naučit se HTML jazyk a do Markdownu jej vkládat (pokud jsem to ještě nezdůraznil, je přípustné kombinovat značky HTML a Markdown jazyků) nebo se naučit ještě značky z rozšířené verze. A co tak zásadního má rozšířený zápis Markdownu? Především jsou to tabulky, psaní horních a dolních indexů (tj. H<sub>2</sub>SO<sub>4</sub> nebo E = m . c<sup>2</sup>) nebo třeba vkládání Emoji (např. 😂 nebo 😃). 
+
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 
 P.S.: I tento text je vytvořen v jazyce Markdown, který je následně upraven do vizuální konečné podoby. 

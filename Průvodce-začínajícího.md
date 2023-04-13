@@ -183,15 +183,28 @@ Prvním krokem automatické instalace na webhostingu je ověření, že vaše b�
 
 Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte zakoupenou službu hostingu, kontaktujte jejich podporu a domluvte s nimi nápravu. Jakékoliv chyby, které vám instalátor oznámí totiž opravdu souvisí s běhovým prostředím, které nemáte z pozice klienta možnost ovlivnit. Neexistuje žádná možnost, že byste požadavky ignorovali, Grav vám v tomto případě nepoběží. Pokud to bude překážkou na straně hostingu, který s vámi nebude chtít danou věc vyřešit (třeba instalaci nějaké chybějící knihovny nebo modulu) musíte asi přejít jinam.
 
-Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a Grav vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Správcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše. Proto volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
+Uvedený případ je ovšem poměrně dost ojedinělý, v drtivé většině případů se s touto obrazovkou vůbec nesetkáte a Grav vám zobrazí jinou obrazovku (pokud jste stáhli instalační balíček se Správcovským doplňkem, což vřele doporučuju) a žádá o vyplnění údajů o správci stránek, jako je uživatelské jméno, kontaktní e-mail či heslo k nově vytvořenému účtu. Mějte na paměti, že bude založen účet tzv. Supersprávce, který na stránkách může vše, podrobnosti dále.
 
 ![Grav - Správcovský modul : Nový uživatel](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-novyuzivatel.png)
 
 **Obrazovka s údaji o uživateli při prvotní inicializaci**
 
->Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají.
+Shrňme si to tedy - na této obrazovce musíte zadat údaje týkající se hlavního správcovského účtu vašich stránek. Zde je seznam polí, která musíte vyplnit: 
 
-Pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
+* **Username**: Uživatelské jméno (malými písmeny), které budete používat při přihlášení do Správcovské části.
+* **Email**: Toto je e-mailová adresa spojená se správcovským účtem. Asi by neměla být falešná, protože vám na ní budou chodit systémové zprávy z vašich webových stránek jako jsou třeba zprávy spojené s obnovením hesla účtu apod.
+* **Password**: Heslo správcovského účtu o minimální délce 8 znaků a s povinným malým písmenem, velkým písmenem a číslicí.
+* **Confirm Password**: Potvrzení hesla. Pole, do kterého zadejte vaše heslo pro ověření, že je shodné s heslem v poli Password.
+* **Full Name**: Skutečné jméno spávce. Můžete tam zadat co chcete, obvykle se u běžného uživatele zadá reálné jméno a příjmení. Políčko je volitelné.
+* **Title**: Viditelné pojmenování vaší pozice tj. např. Správce nebo uživatel apod.
+
+>Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají. Také volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
+
+Poté klikněte na tlačítko Create User. Redakční systém vás přihlásí do Správcovské části.
+
+Pokud chcete, můžete se také podívat do [oficiální anglické dokumentace](https://learn.getgrav.org/admin-panel/introduction#creating-a-user).
+
+A pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
 ![Grav : Výchozí vzhled po instalaci](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-vychozi_vzhled.jpeg)
 
 **Výchozí vzhled Gravu po instalaci CORE+Admin balíčku**

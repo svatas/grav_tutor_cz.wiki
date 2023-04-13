@@ -220,28 +220,23 @@ To, co vidíte, je výchozí vzhled, který je strohý a neměl by vás vystraš
 
 Jedna věc jsou stránky s nějakým výchozím obsahem, ale druhou, podstatně důležitější věcí, je možnost provádění úprav. Tady se opět projeví jedna ze základních příjemných vlastností redakčních systémů. Pro správu a provádění úprav stránek vůbec nepotřebujete nějaký externí textový editor. Vlastně jen přepnete vaše stránky do speciálního módu pro správu. Slouží k tomu tzv. Správcovský modul (Admin panel), který je vlastně základem toho, že má Grav tak dobrou reputaci. Abyste se do speciálního módu pro správu dostali, musíte zvolit ten správný odkaz. Správa je dostupná pomocí klíčového slova ADMIN přidaného na konec adresního řádku. Pokud sídlí vaše stránky na adrese [www.mojesuperdomena.cz](http://www.mojesuperdomena.cz/) stačí nakonec přidat řetězec /admin. Odkaz pak vypadá např. [www.mojesuperdomena.cz/admin](http://www.mojesuperdomena.cz/admin).
 
-![**Obrázek – Přihlašovací obrazovka do Správcovské části**](https://github.com/svatas/grav_tutor_cz/blob/main/grav-admin-login-page.png)
+![Obrázek – Přihlašovací obrazovka do Správcovské části](https://github.com/svatas/grav_tutor_cz/blob/main/grav-admin-login-page.png)
 **Obrázek – Přihlašovací obrazovka do Správcovské části**
 
-Je jasné, že do Správcovské části se nedostanete jen tak, že znáte ten správný odkaz. Potřebujete znát ještě uživatelské jméno hlavního správce (anglicky Super Admin) a také heslo. Teprve až po jejich zadání a kliknutí na tlačítko Přihlásit (anglicky Login) se před vámi objeví rozhraní správcovské části. Uživatelské jméno a heslo definujete právě při tom prvotním kroku inicializace, proto je důležité si jméno a heslo zapamatovat.
+Je jasné, že do Správcovské části se nedostanete jen tak, že znáte ten správný odkaz. Potřebujete znát ještě uživatelské jméno hlavního správce (anglicky Super Admin) a také heslo. Teprve až po jejich zadání a kliknutí na tlačítko Přihlásit (anglicky Login) se před vámi objeví rozhraní správcovské části. Uživatelské jméno (anglicky Username) a heslo (anglicky Password) definujete právě při tom prvotním kroku inicializace, proto je důležité si jméno a heslo zapamatovat.
 
 >Člověk je tvor omylný a tak se může snadno stát, že jste si nezapamatovali uživatelské jméno a heslo. Pokud trpíte ztrátou paměti menší, můžete snadno zjistit jméno právě založeného uživatele a pak už stačí jen zadat heslo. Pomocí FTP přístupu (nebo pokud provozujete GRAV na lokálním serveru s plným přístupem němu) se přesuňte do složky /users a podívejte se, jaký soubor s příponou yaml se tam vyskytuje. Co je před tečkou, je uživatelské jméno. V našem případě tam bude spravce.yaml. Pokud však neznáte heslo, existuje jen jediná možnost – vymazání tohoto souboru. Po příchodu na stránku se znovu objeví obrazovka s možností zadání parametrů účtu hlavního správce. Dejte si však pozor na to, že kdokoliv, kdo na vaše stránky přijde a zavítal by na stránku správcovské části, by mohl ten účet založit také. Proto by mezi vymazání souboru a přechodem k vygenerování účtu znovu měla uplynout co nejkratší doba, abyste „záškodníka" eliminovali.
 
-## Custom Admin URL
-One way to help keep your admin panel secure is to hide its location. To do this would be to change the URL from
+## Změna odkazu na správcovskou část
+Pokud chcete vaše stránky více zabezpečit, nabízí se kromě změny výchozího uživatelského jména Admin na jiné i "skrýt" výchozí cestu k modulu. V podstatě jde o změnu adresy z `http://www.mojesuperdomena.cz/admin` na nějakou jinou, méně očekávatelnou.
 
-http://yourwebsite.com/admin
-to something more ambiguous that is going to be harder for someone to guess. To do this you need to locate admin.yaml which can be found in user/plugins/admin/ folder and copy this to user/config/plugins/admin.yaml.
+Jde to provést úpravou souboru `admin.yaml`. Najděte jej ve složce `user/plugins/admin/` a zkopírujte jej na `user/config/plugins/admin.yaml`. Tím zabráníte tomu, že by se vám při budoucí aktualizaci soubor přepsal výchozím souborem pocházejícím z čisté instalace.
 
-Then change the line route: '/admin' to something more ambiguous, for example route: '/myspecialplace', this way if you need to access the admin panel for your grav site you will enter
-
-http://yourwebsite.com/myspecialplace
-
-
-**Obrázek – Úvodní obrazovka Správcovské části**
+V souboru najděte řádek `route: '/admin'` a změňte jej na něco méně návodného, např. `route: '/mojesprava'`. Změny uložte. Poté už bude vaše správcovské rozhraní vždy dostupné na odkaze `http://www.mojesuperdomena.cz/mojesprava`.
 
 ## Obhlídka správcovského rozhraní
 
+**Obrázek – Úvodní obrazovka Správcovské části**
 Správcovský modul (také někdy Admin modul) je rozšíření redakčního systému GRAV, které do líbivého grafického rozhraní přináší funkce pro správu stránek bez nutnosti přímé editace souborů uložený v souborovém systému. Je vytvořen tak, aby i naprostý začátečník mohl velmi jednoduše přidávat obsah. Jde tedy o zprostředkování nástroje pro správu obsahu tak, aby se uživatel soustředil na obsah a ne na způsoby, jak jej na stránky dostat.
 
 >Pokud jste pokročilý uživatel a nechcete se správcovským modulem zabývat, stále máte možnost upravovat stránky a konfiguraci ručně a přímo v příslušných souborech.

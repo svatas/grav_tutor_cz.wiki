@@ -179,6 +179,7 @@ Instalace je poměrně triviální akce. Vlastně žádná instalace ani neexist
 
 Prvním krokem automatické instalace na webhostingu je ověření, že vaše běhové prostředí splňuje všechny nezbytné podmínky, abyste zde mohli Grav provozovat. Pokud instalační proces shledá, že některé parametry nesplňují to, co GRAV očekává, informuje vás o tom. 
 
+![](https://github.com/svatas/grav_tutor_cz/blob/main/grav-problems.png)
 **Obrázek – parametry instalace**
 
 Abyste mohli pokračovat dále, musíte se s požadavky vypořádat. Pokud máte zakoupenou službu hostingu, kontaktujte jejich podporu a domluvte s nimi nápravu. Jakékoliv chyby, které vám instalátor oznámí totiž opravdu souvisí s běhovým prostředím, které nemáte z pozice klienta možnost ovlivnit. Neexistuje žádná možnost, že byste požadavky ignorovali, Grav vám v tomto případě nepoběží. Pokud to bude překážkou na straně hostingu, který s vámi nebude chtít danou věc vyřešit (třeba instalaci nějaké chybějící knihovny nebo modulu) musíte asi přejít jinam.

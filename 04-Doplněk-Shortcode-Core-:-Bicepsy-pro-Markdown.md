@@ -23,9 +23,9 @@ Jeden příklad místo stránek textu:
 
 ` [center]Tento text je zarovnaný doprostřed.[/center] `
 
-- právě jste použili značky formátu Shortcode!(1)
+- právě jste použili značky formátu Shortcode!<sup>**1**</sup>
 
->(1)Pokud nebudete mít nainstalovaný doplněk Shortcode Core (viz výše), nic se nestane. Doplněk není standardní součástí redakčního systému Grav.
+><sup>**1**</sup>Pokud nebudete mít nainstalovaný doplněk Shortcode Core (viz výše), nic se nestane. Doplněk není standardní součástí redakčního systému Grav.
 
 Velkou výhodou je, že psaní značek není nijak komplikované a snadno si je zapamatujete.
 

@@ -200,11 +200,11 @@ Shrňme si to tedy - na této obrazovce musíte zadat údaje týkající se hlav
 
 >Pár bezpečnostních tipů je asi jasných. Heslo by mělo být poměrně složité a nemělo by být možné jej se znalostí vaší osoby lehce uhádnout. Velkým plus je, že si můžete zvolit i uživatelské jméno správce. Pokud zadáte cokoliv jiného než „admin", vyřadíte velkou spoustu automatizovaných útoků, které se jménem admin počítají. Také volte heslo účtu uvážlivě, naprosto nevhodná jsou hesla typu „123456" nebo „heslo", ale to asi nemusím opakovat. Heslo samozřejmě můžete později změnit.
 
-Poté klikněte na tlačítko Create User. Redakční systém vás přihlásí do Správcovské části.
+Poté klikněte na tlačítko `Create User`. Redakční systém vás přihlásí do Správcovské části.
 
 Pokud chcete, můžete se také podívat do [oficiální anglické dokumentace](https://learn.getgrav.org/admin-panel/introduction#creating-a-user).
 
-> Políčko Clear Form slouží k vymazání již vyplněných hodnot ve formuláři.
+> Tlačítko `Clear Form` slouží k vymazání již vyplněných hodnot ve formuláři.
 
 A pokud vše vyplníte, dostanete se na domovskou stránku vaší web prezentace.
 ![Grav : Výchozí vzhled po instalaci](https://github.com/svatas/grav_tutor_cz/blob/main/Grav-vychozi_vzhled.jpeg)

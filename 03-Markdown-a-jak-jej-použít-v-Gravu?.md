@@ -58,7 +58,7 @@ Odkaz na `[url=https://cs.wikipedia.org/wiki/Markdown]`Markdown dokumentaci`[/ur
 
 **Markdown**
 
-Odkaz na `(`Markdown dokumentaci`)[`https://cs.wikipedia.org/wiki/Markdown`]`
+Odkaz na `[Markdown dokumentaci](https://cs.wikipedia.org/wiki/Markdown)`
 
 >Markdown vlastně jen opticky oddělí pomocí značek `[` a `]` text odkazu a pomocí značek `(` a `)`  obaluje vlastní odkaz na stránku/obrázek apod.
 

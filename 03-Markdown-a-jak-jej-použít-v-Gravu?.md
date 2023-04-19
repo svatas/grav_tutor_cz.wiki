@@ -64,7 +64,7 @@ Odkaz na `[`Markdown dokumentaci`](`https://cs.wikipedia.org/wiki/Markdown`)`
 
 Používání Markdown jazyka je vlastně velmi jednoduché a intuitivní. Pokud si prostudujete [základní dokumentaci](https://cs.wikipedia.org/wiki/Markdown#P%C5%99%C3%ADklad_u%C5%BEit%C3%AD), můžete vytvářet texty po několika minutách.
 
-Jen pro úplnost - vyčerpávající přehled [https://www.markdownguide.org/basic-syntax/](všech značek) jazyka Markdown je ve zmíněném odkaze.
+Jen pro úplnost - vyčerpávající přehled [všech značek](https://www.markdownguide.org/basic-syntax/) jazyka Markdown je ve zmíněném odkaze.
 
 # A jak to souvisí s Gravem?
 Asi je jasné, že po takto podrobném výkladu musí být důvod výkladu jen ten, že Grav nějakým způsobem Markdwon využívá. Ano, pro psaní textů v rámci redakčního systému můžete vkládat různé značky do textu pomocí Markdown jazyka. jako koncový uživatel máte dvě možnosti:
